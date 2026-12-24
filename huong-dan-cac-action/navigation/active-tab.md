@@ -1,3 +1,7 @@
+---
+description: Chuyển sang một tab khác đang mở.
+---
+
 # Active tab
 
 Hành động này giúp tool chuyển sang một tab khác đang mở trên trình duyệt.
@@ -16,7 +20,7 @@ Sau khi chuyển, mọi thao tác tiếp theo (click, nhập liệu, cào dữ l
   * By Index: Chuyển tab dựa theo số thứ tự vị trí (tính từ trái qua phải, bắt đầu từ số 0).
   * By Prefix URL: Chuyển tab dựa theo phần đầu của địa chỉ đường dẫn (URL). Hệ thống sẽ quét qua các tab đang mở, tab nào có URL bắt đầu bằng chuỗi ký tự bạn điền vào thì sẽ được kích hoạt lên.
 
-#### 💡 Lời Khuyên Cho Người Dùng
+#### 💡 Lời khuyên
 
 Khi sử dụng tính năng chuyển tab, bạn nên ưu tiên chọn phương thức **By Prefix URL**.
 

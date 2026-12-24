@@ -1,3 +1,7 @@
+---
+description: Xem một hình có đang hiện trên màn hình không.
+---
+
 # Image exists
 
 Hành động này giúp tool "liếc" nhanh một lần xem hình ảnh mục tiêu có đang hiển thị trên màn hình hay không. Kết quả trả về ngay lập tức là True (nếu thấy) hoặc False (nếu không thấy).

@@ -1,3 +1,7 @@
+---
+description: Lấy danh sách các file trong một thư mục.
+---
+
 # Folder get file list
 
 Folder get file list là hành động dùng để quét một thư mục trên máy tính và thu thập toàn bộ đường dẫn của các tệp tin (file) đang có bên trong thư mục đó, sau đó lưu tất cả vào một mảng danh sách (array) ở biến đầu ra.

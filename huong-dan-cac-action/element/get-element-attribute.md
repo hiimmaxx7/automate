@@ -1,3 +1,7 @@
+---
+description: Lấy thông tin ẩn của phần tử, ví dụ link, src ảnh.
+---
+
 # Get element attribute
 
 Hành động này giúp bạn "bóc tách" những thông tin ẩn bên trong một phần tử trên trang web và lưu nó vào một biến để dùng sau.
@@ -7,7 +11,7 @@ Hành động này giúp bạn "bóc tách" những thông tin ẩn bên trong m
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/AwlJt1TG80U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Element XPath: Đường dẫn mã định danh (XPath) của phần tử chứa thuộc tính cần lấy trên giao diện trang web.
 * Attribute name: Tên của thuộc tính mà bạn muốn bốc tách dữ liệu.

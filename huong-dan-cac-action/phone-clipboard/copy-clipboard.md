@@ -8,7 +8,7 @@ Copy clipboard là hành động lấy nội dung đang có trong bộ nhớ t�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/7jdGyxH6V-Y).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Output Variable Name: Tên biến lưu nội dung clipboard đọc được từ thiết bị.
 

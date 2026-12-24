@@ -8,7 +8,7 @@ Start app là hành động mở và đưa một ứng dụng đã cài lên ch�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/Y3fCTzU9M4U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Package name: Tên gói của ứng dụng cần mở, ví dụ `com.facebook.katana`.
 

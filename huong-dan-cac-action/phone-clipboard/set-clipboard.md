@@ -8,7 +8,7 @@ Set clipboard là hành động ghi một đoạn văn bản vào bộ nhớ t�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/7jdGyxH6V-Y).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Text: Nội dung văn bản cần đưa vào clipboard, ví dụ `https://24h.com.vn`. Có thể nhập trực tiếp hoặc dùng biến.
 

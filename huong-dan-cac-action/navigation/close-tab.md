@@ -1,3 +1,7 @@
+---
+description: Đóng tab đang mở.
+---
+
 # Close tab
 
 Close tab là hành động ra lệnh cho trình duyệt lập tức tắt thẻ (tab) hiện tại đang được kích hoạt (active). Hành động này không có bất kỳ tham số cấu hình nào kèm theo.

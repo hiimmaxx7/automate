@@ -1,3 +1,7 @@
+---
+description: Tải lại trang, giống bấm F5.
+---
+
 # Reload
 
 Reload là hành động ra lệnh cho trình duyệt tiến hành làm mới và tải lại toàn bộ nội dung của trang web hiện tại, tương tự như việc bạn nhấn vào nút mũi tên vòng tròn (F5) trên trình duyệt. Hành động này hoạt động tự động và không có bất kỳ tham số cấu hình nào kèm theo.

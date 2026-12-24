@@ -1,7 +1,5 @@
 ---
-description: >-
-  While là khối lệnh dùng để lặp đi lặp lại một nhóm hành động liên tục cho đến
-  khi một điều kiện (Condition) được thỏa mãn thì mới dừng lại.
+description: Lặp lại một nhóm action khi điều kiện còn đúng.
 ---
 
 # While

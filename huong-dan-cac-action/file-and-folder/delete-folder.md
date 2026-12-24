@@ -1,3 +1,7 @@
+---
+description: Xoá cả một thư mục khỏi máy.
+---
+
 # Delete folder
 
 Delete folder là hành động dùng để xóa bỏ hoàn toàn một thư mục ra khỏi ổ cứng máy tính theo đường dẫn được chỉ định. Khi thực thi, hành động này sẽ quét sạch và xóa toàn bộ các tệp tin cũng như các thư mục con nằm bên trong nó.
@@ -6,7 +10,7 @@ Delete folder là hành động dùng để xóa bỏ hoàn toàn một thư m�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Folder Path: Đường dẫn tuyệt đối dẫn đến thư mục cần xóa trên máy tính (Ví dụ: `D:\GPM_Data\temp_cache`).
 

@@ -8,7 +8,7 @@ Stop app là hành động buộc dừng (force stop) một ứng dụng đang c
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/Y3fCTzU9M4U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Package name: Tên gói của ứng dụng cần dừng, ví dụ `com.facebook.katana`.
 

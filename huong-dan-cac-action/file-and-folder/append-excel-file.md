@@ -1,7 +1,5 @@
 ---
-description: >-
-  Thêm dữ liệu mới vào cuối một file excel hiện có mà không ghi đè nội dung hiện
-  tại.
+description: Thêm một dòng mới vào cuối file Excel, không đè dữ liệu cũ.
 ---
 
 # Append excel file
@@ -10,7 +8,7 @@ Append excel file là hành động thông minh dùng để tự động tìm ki
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * File Path: Đường dẫn tuyệt đối dẫn đến file Excel cần chèn thêm dữ liệu (Ví dụ: `D:\GPM\data.xlsx`).
 * Sheet index: Vị trí của trang tính (sheet) cần ghi dữ liệu, bắt đầu tính từ 0 _(Sheet đầu tiên là `0`)_.

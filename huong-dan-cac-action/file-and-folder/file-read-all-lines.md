@@ -1,3 +1,7 @@
+---
+description: Đọc file txt, mỗi dòng thành một phần tử.
+---
+
 # File read all lines
 
 File read all lines là hành động dùng để đọc một file văn bản `.txt` và tự động tách mỗi dòng trong file thành một phần tử riêng biệt, sau đó lưu toàn bộ vào một mảng danh sách (array) ở biến đầu ra.

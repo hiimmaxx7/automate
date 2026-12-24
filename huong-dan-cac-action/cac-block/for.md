@@ -1,8 +1,5 @@
 ---
-description: >-
-  For là khối lệnh dùng để lặp đi lặp lại một nhóm hành động với số lần được xác
-  định trước. Vòng lặp này sử dụng một biến đếm mặc định là $loopIndex để theo
-  dõi tiến trình lặp.
+description: Lặp lại một nhóm action với số lần định trước.
 ---
 
 # For

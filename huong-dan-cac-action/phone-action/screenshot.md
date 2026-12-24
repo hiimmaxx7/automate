@@ -8,7 +8,7 @@ Screenshot là hành động chụp ảnh màn hình thiết bị điện thoạ
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/WhRCpYVeagA).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Output path: Thư mục trên máy tính để lưu ảnh, ví dụ `D:\img`.
 * File name: Tên file ảnh, ví dụ `screenshot_1.jpg`.

@@ -1,3 +1,7 @@
+---
+description: Chờ đến khi nút hoặc ô nhập hiện ra rồi mới làm tiếp.
+---
+
 # Wait element
 
 Hành động này giúp tool tạm dừng và "canh" đến khi nào một thành phần trên trang web (như nút bấm, ô nhập liệu) xuất hiện thì mới làm việc tiếp. Nếu quá thời gian chờ mà chưa thấy, tool sẽ tự bỏ qua.
@@ -6,7 +10,7 @@ Hành động này giúp tool tạm dừng và "canh" đến khi nào một thà
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/AwlJt1TG80U).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Element XPath: Đường dẫn mã định danh (XPath) của phần tử bạn cần chờ đợi trên giao diện trang web (Ví dụ: `//button[@type="submit"]`).
 * Timeout (s): Thời gian giới hạn tối đa (tính bằng giây) để hệ thống ngồi chờ phần tử xuất hiện. Nếu quá thời gian này mà phần tử vẫn chưa tải ra, kịch bản sẽ tự động chuyển sang hành động tiếp theo trong luồng.

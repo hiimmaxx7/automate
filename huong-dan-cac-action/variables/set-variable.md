@@ -1,3 +1,7 @@
+---
+description: Tạo biến hoặc đổi giá trị của biến.
+---
+
 # Set variable
 
 Đây là hành động dùng để tạo mới hoặc thay đổi giá trị của một biến (thùng chứa dữ liệu) trong kịch bản. Ngoài ra, hành động này còn cho phép bạn tạo các ô nhập liệu ngay tại giao diện chính, giúp người dùng tự điền thông tin trước khi bắt đầu chạy tool.

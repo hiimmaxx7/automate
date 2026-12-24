@@ -1,3 +1,7 @@
+---
+description: Click lặp lại nhiều lần đến khi được thì thôi.
+---
+
 # Mouse try to click
 
 Mouse try to click là hành động nâng cao của nhóm lệnh chuột, cho phép kịch bản thực hiện thao tác nhấp chuột lặp đi lặp lại nhiều lần vào một mục tiêu cho đến khi thỏa mãn một điều kiện mong muốn thì mới dừng lại.

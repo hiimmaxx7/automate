@@ -1,3 +1,7 @@
+---
+description: Đi vào trong iframe (khung nhúng) để thao tác.
+---
+
 # Switch to frame
 
 Trong cấu trúc thiết kế trang web, Iframe (Inline Frame) được hiểu là một cửa sổ trình duyệt độc lập nằm nhúng bên trong một trang web khác.

@@ -1,3 +1,7 @@
+---
+description: Di chuột đến một vị trí trên trang.
+---
+
 # Mouse move
 
 ### Hành động di chuyển con trỏ chuột (Mouse move)

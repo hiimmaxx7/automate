@@ -1,3 +1,7 @@
+---
+description: Kiểm tra thư mục có trên máy hay chưa.
+---
+
 # Folder exists
 
 Folder exists là hành động dùng để kiểm tra xem một thư mục (folder) có đang tồn tại trên ổ cứng máy tính theo đường dẫn được chỉ định hay không. Kết quả trả về của hành động này là một giá trị Logic: True (Nếu tìm thấy thư mục) hoặc False (Nếu thư mục không tồn tại).
@@ -6,7 +10,7 @@ Hành động này thường được dùng làm bước đệm trước khi b�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Folder Path: Đường dẫn tuyệt đối dẫn đến thư mục cần kiểm tra trên máy tính (Ví dụ: `D:\GPM_Data`).
 * Output variable: Tên biến lưu kết quả kiểm tra (`True` hoặc `False`).

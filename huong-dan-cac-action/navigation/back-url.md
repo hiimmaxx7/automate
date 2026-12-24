@@ -1,3 +1,7 @@
+---
+description: Quay lại trang trước, giống bấm nút Back.
+---
+
 # Back URL
 
 Back URL là hành động ra lệnh cho trình duyệt quay trở lại trang web vừa truy cập trước đó trong lịch sử duyệt web, tương tự như việc bạn nhấn vào nút mũi tên quay lại (Back) ở góc trên cùng bên trái của trình duyệt Chrome hoặc Firefox. Hành động này hoạt động tự động và không có bất kỳ tham số cấu hình nào kèm theo.

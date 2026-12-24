@@ -1,10 +1,14 @@
+---
+description: Lấy ID của tiện ích (extension) đã cài trên trình duyệt.
+---
+
 # Get extension id
 
 Get extension id là hành động ra lệnh cho trình duyệt trích xuất mã định danh duy nhất (Extension ID) của các tiện ích (Extensions) đang được cài đặt bên trong Profile trình duyệt hiện tại. Mã ID này cực kỳ quan trọng để bạn có thể dùng trong các lệnh tiếp theo như điều hướng trực tiếp đến trang cấu hình hoặc ví điện tử của tiện ích đó (ví dụ: mở nhanh ví MetaMask, Tonkeeper, OKX Wallet...).
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/I4-kZ7repv8).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Extension name: Tên của tiện ích mở rộng hiển thị trên trình duyệt mà bạn muốn lấy ID.
   * _Lưu ý_: Hệ thống áp dụng cơ chế tìm kiếm tương đối, bạn không cần điền chính xác toàn bộ tên mà chỉ cần chứa cụm từ đặc trưng là được (Ví dụ: chỉ cần điền `MetaMask` hoặc `OKX` thay vì phải gõ đầy đủ tên dài dòng).

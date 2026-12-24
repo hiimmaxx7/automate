@@ -1,7 +1,5 @@
 ---
-description: >-
-  Increase variable dùng để cộng thêm một giá trị số (được xác định ở mục
-  Increase by) vào một biến.
+description: Cộng thêm vào giá trị của một biến số.
 ---
 
 # Increase variable

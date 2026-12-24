@@ -8,7 +8,7 @@ Pull file là hành động sao chép một file từ bộ nhớ thiết bị đ
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/CY9salGJqBw).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Phone file: Đường dẫn file nguồn trên thiết bị, ví dụ `/storage/emulated/0/Facebook.apk`.
 * Local file: Đường dẫn đích trên máy tính nơi lưu file, ví dụ `D:\Facebook_573.0.0.37.74_APKPure.apk`.

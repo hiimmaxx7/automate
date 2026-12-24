@@ -1,3 +1,7 @@
+---
+description: Chuyển sang cửa sổ mới bật ra để thao tác.
+---
+
 # Switch to popup
 
 Switch to popup là hành động ra lệnh cho kịch bản dịch chuyển quyền điều khiển từ cửa sổ trình duyệt hiện tại sang một cửa sổ con mới vừa được bật lên (Popup Window).
@@ -9,7 +13,7 @@ Switch to popup là hành động ra lệnh cho kịch bản dịch chuyển quy
 * Iframe: Là một "khung tranh" nằm nhúng bên trong cùng một tab trang web.
 * Popup: Là một cửa sổ hoàn toàn mới xé toạc ra khỏi tab cũ, hoạt động độc lập (có thanh tiêu đề và nút phóng to/thu nhỏ/tắt riêng).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Popup Title: Tiêu đề của cửa sổ popup bạn muốn chuyển sang. Hệ thống áp dụng cơ chế tìm kiếm tương đối (chỉ cần tiêu đề popup chứa cụm từ bạn nhập là hệ thống sẽ tự động nhận diện và nhảy vào).
 

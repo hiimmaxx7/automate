@@ -1,7 +1,5 @@
 ---
-description: >-
-  Decrease variable dùng để trừ đi một giá trị số (được xác định ở mục Decrease
-  by) từ một biến.
+description: Trừ bớt giá trị của một biến số.
 ---
 
 # Decrease variable

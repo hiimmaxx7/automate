@@ -8,7 +8,7 @@ Type text là hành động nhập (gõ) một đoạn văn bản vào ô nhập
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/WhRCpYVeagA).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * XPath: XPath của ô nhập liệu cần gõ vào, ví dụ `//node[@resource-id="com.android.chrome:id/url_bar"]`. Xem cách lấy XPath tại [Hướng dẫn xác định XPath & toạ độ](huong-dan-xac-dinh-xpath-va-toa-do.md).
 * Text: Nội dung văn bản cần gõ, ví dụ `tinhte.vn`.

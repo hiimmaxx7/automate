@@ -1,3 +1,7 @@
+---
+description: Cuộn đến khi thấy phần tử cần tìm.
+---
+
 # Scroll to element
 
 Hành động này ra lệnh cho trình duyệt tự tính toán và cuộn trang một cách thông minh cho đến khi phần tử (element) bạn chọn xuất hiện ngay trong tầm nhìn của màn hình.
@@ -6,7 +10,7 @@ Hành động này ra lệnh cho trình duyệt tự tính toán và cuộn tran
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/cCTEtuMtz-s).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * XPath: Đường dẫn mã định danh (XPath) của phần tử mục tiêu mà bạn muốn đưa vào tầm nhìn (Ví dụ: `//button[@id="btn-load-more"]` hoặc `//div[@class="footer-section"]`).
 

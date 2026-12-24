@@ -1,3 +1,7 @@
+---
+description: Thoát ngay khỏi vòng lặp.
+---
+
 # Exit loop
 
 Exit loop là hành động dùng để cưỡng ép thoát ra khỏi vòng lặp hiện tại (For hoặc While) ngay lập tức, bất chấp việc vòng lặp đó đã chạy hết số lần quy định hay chưa. Sau khi thoát ra, hệ thống sẽ tiếp tục thực thi các hành động nằm ngay dưới khối lặp đó.

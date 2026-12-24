@@ -1,3 +1,7 @@
+---
+description: Cắt một chuỗi thành nhiều phần theo ký tự ngăn cách.
+---
+
 # Split text
 
 Split text dùng để chia nhỏ một chuỗi văn bản lớn thành một mảng (danh sách) gồm nhiều phần tử con dựa trên một ký tự phân tách (Delimiter) được chỉ định (ví dụ: dấu `|`, dấu phẩy `,`, dấu hai chấm `:`...).

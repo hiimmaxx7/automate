@@ -1,10 +1,14 @@
+---
+description: Sao chép một file sang chỗ khác.
+---
+
 # Copy file
 
 Copy file là hành động dùng để sao chép một tệp tin từ vị trí này sang một vị trí khác trên ổ cứng máy tính. Hành động này sẽ tạo ra một bản sao hoàn toàn mới tại nơi đến và vẫn giữ nguyên tệp tin gốc ở vị trí ban đầu.
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Source File: Đường dẫn tuyệt đối của file nguồn cần copy (Ví dụ: `D:\data\template.xlsx`).
 * Destination File: Đường dẫn tuyệt đối của file đích nơi sao chép đến (Ví dụ: `D:\backup\report_2026.xlsx`).

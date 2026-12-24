@@ -1,3 +1,7 @@
+---
+description: Chuyển file sang chỗ khác hoặc đổi tên file.
+---
+
 # Move/rename file
 
 Move / rename file là hành động đa năng dùng để di chuyển một tệp tin từ vị trí này sang vị trí khác, hoặc đổi tên của tệp tin đó ngay tại vị trí hiện tại trên ổ cứng máy tính.
@@ -6,7 +10,7 @@ Khác với sao chép (Copy file), hành động này sẽ cắt hẳn dữ li�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Source File: Đường dẫn tuyệt đối của file nguồn cần di chuyển hoặc cần đổi tên (Ví dụ: `D:\data\old_name.txt`).
 * Destination File: Đường dẫn tuyệt đối của file đích nơi chuyển đến, hoặc đường dẫn chứa tên file mới sau khi đổi (Ví dụ: `E:\backup\old_name.txt` hoặc `D:\data\new_name.txt`).

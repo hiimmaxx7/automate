@@ -1,3 +1,7 @@
+---
+description: Tìm một hình trên màn hình và lấy toạ độ để click.
+---
+
 # Image search
 
 Đây là hành động nâng cao giúp quét toàn bộ màn hình, tìm vị trí của ảnh mục tiêu và trả về chính xác tọa độ (X, Y) của tâm ảnh đó.

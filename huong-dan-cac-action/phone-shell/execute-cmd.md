@@ -8,7 +8,7 @@ Execute CMD là hành động chạy một lệnh shell **bên trong** thiết b
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/03NWE3RaSAc).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Script: Lệnh shell cần chạy trong thiết bị (không kèm `adb shell`), ví dụ `svc wifi enable` hoặc `getprop ro.product.model`.
 * Output Variable Name: Tên biến lưu kết quả trả về, ví dụ `check`.

@@ -1,10 +1,14 @@
+---
+description: Gửi yêu cầu tới API hoặc web khác và nhận kết quả về.
+---
+
 # HTTP Request
 
 ### Hành động gửi yêu cầu mạng (HTTP Request)
 
 HTTP Request là hành động nâng cao dùng để gửi các yêu cầu mạng trực tiếp từ kịch bản đến một hệ thống máy chủ (Server), API bên thứ ba hoặc các website mà không cần phải mở giao diện trình duyệt để tương tác thủ công. Hành động này giúp tối ưu hóa tốc độ xử lý dữ liệu lên gấp hàng chục lần.
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * URL: Địa chỉ đường dẫn của tài nguyên hoặc API trên máy chủ cần tương tác (Ví dụ: `[https://api.telegram.org/bot.../sendMessage](https://api.telegram.org/bot.../sendMessage)`).
 * Method: Phương thức giao tiếp để định nghĩa hành động thực hiện:

@@ -1,3 +1,7 @@
+---
+description: Cuộn lên đầu trang.
+---
+
 # Scroll to top
 
 Scroll to top là hành động ra lệnh cho trình duyệt lập tức cuộn toàn bộ màn hình ngược lên trên cùng vị trí xuất phát đầu tiên của trang web. Hành động này hoạt động hoàn toàn tự động và không có bất kỳ tham số cấu hình nào kèm theo.

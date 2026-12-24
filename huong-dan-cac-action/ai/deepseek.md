@@ -1,3 +1,7 @@
+---
+description: Hỏi DeepSeek ngay trong kịch bản, rẻ hơn ChatGPT.
+---
+
 # DeepSeek
 
 DeepSeek là hành động tích hợp sẵn giúp kịch bản GPM Automate của bạn kết nối thẳng tới hệ thống API của DeepSeek. Với ưu thế vượt trội về chi phí siêu rẻ và khả năng tư duy logic, lập trình, ngôn ngữ vô cùng mạnh mẽ, hành động này là một sự thay thế hoặc bổ sung hoàn hảo bên cạnh Chat GPT để tự động hóa các tác vụ tạo nội dung, phân tích dữ liệu, hay xử lý văn bản thông minh.

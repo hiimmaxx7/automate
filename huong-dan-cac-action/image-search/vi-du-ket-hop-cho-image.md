@@ -1,3 +1,7 @@
+---
+description: Ví dụ dùng kết hợp các action tìm ảnh.
+---
+
 # Ví dụ kết hợp cho Image
 
 Để tạo ra một kịch bản automation thông minh, xử lý mượt mà các tình huống thực tế trên giao diện (UI) trang web hoặc phần mềm, việc kết hợp bộ 3 hành động này theo một luồng logic chặt chẽ là giải pháp tối ưu nhất.

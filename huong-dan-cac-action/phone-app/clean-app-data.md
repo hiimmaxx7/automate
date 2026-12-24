@@ -8,7 +8,7 @@ Clean app data là hành động xóa toàn bộ dữ liệu và bộ nhớ đ�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/Y3fCTzU9M4U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Package name: Tên gói của ứng dụng cần xóa dữ liệu, ví dụ `com.facebook.katana`.
 

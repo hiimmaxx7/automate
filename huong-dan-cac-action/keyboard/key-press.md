@@ -1,5 +1,5 @@
 ---
-description: Gõ một nội dung lên trang web.
+description: Gõ chữ hoặc bấm phím trên trang web.
 ---
 
 # Key press
@@ -17,7 +17,7 @@ Hành động cung cấp 3 cơ chế tương tác bàn phím linh hoạt:
    * _Danh sách phím hệ thống hỗ trợ_: Alt, ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Backspace, Cancel, Clear, Command, Control, Decimal, Delete, Divide, Down, End, Enter, Equal, Escape, F1 đến F12, Help, Home, Insert, Left, LeftAlt, LeftControl, LeftShift, Meta, Multiply, Null, NumberPad0 đến NumberPad9, PageDown, PageUp, Pause, Return, Right, Semicolon, Separator, Shift, Space, Subtract, Tab, Up, ZenkakuHankaku.
 3. Text: Gõ hoặc dán một đoạn văn bản (chuỗi ký tự) vào ô nhập liệu.
 
-#### Các tham số cấu hình:
+#### Tham số cấu hình
 
 * KEY: Ô nhập nội dung tương tác.
   * Nếu chọn kiểu Text: Nhập đoạn văn bản bạn muốn gõ.

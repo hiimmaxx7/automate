@@ -1,3 +1,7 @@
+---
+description: Đổi file ảnh thành chuỗi chữ để gửi đi qua API.
+---
+
 # Image to Base64
 
 Hành động này giúp bạn mã hóa một file ảnh trên máy tính thành một chuỗi ký tự văn bản (chuỗi Base64) dài.
@@ -6,7 +10,7 @@ Hành động này giúp bạn mã hóa một file ảnh trên máy tính thành
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/xWu0g35YTGo).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Image Path: Đường dẫn tuyệt đối dẫn đến file ảnh trên máy tính cần chuyển đổi (Ví dụ: `D:\GPM_Data\captcha.png`).
 * Output variable: Tên biến lưu chuỗi ký tự Base64 sau khi mã hóa thành công.

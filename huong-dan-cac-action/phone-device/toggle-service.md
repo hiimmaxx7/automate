@@ -8,7 +8,7 @@ Toggle service là hành động bật/tắt (chuyển trạng thái) một dị
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/CY9salGJqBw).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Service type: Chọn dịch vụ cần bật/tắt:
   * `Airplane mode`: Chế độ máy bay (ngắt toàn bộ kết nối không dây).

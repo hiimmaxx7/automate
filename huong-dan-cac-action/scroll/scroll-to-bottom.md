@@ -1,3 +1,7 @@
+---
+description: Cuộn xuống cuối trang.
+---
+
 # Scroll to bottom
 
 Scroll to bottom là hành động ra lệnh cho trình duyệt lập tức cuộn toàn bộ màn hình thẳng xuống vị trí dưới cùng của trang web hiện tại. Hành động này hoạt động tự động và không có bất kỳ tham số cấu hình nào kèm theo.

@@ -8,7 +8,7 @@ Paste clipboard là hành động dán nội dung đang có trong clipboard củ
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/7jdGyxH6V-Y).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * XPath: XPath của phần tử cần dán nội dung vào, ví dụ `//node[@resource-id="com.android.chrome:id/url_bar"]`. Xem cách lấy XPath tại [Hướng dẫn xác định XPath & toạ độ](../phone-action/huong-dan-xac-dinh-xpath-va-toa-do.md).
 

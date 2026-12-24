@@ -1,3 +1,7 @@
+---
+description: Chuyển thư mục sang chỗ khác hoặc đổi tên thư mục.
+---
+
 # Move / rename folder
 
 Move / rename folder là hành động đa năng dùng để di chuyển toàn bộ một thư mục (bao gồm tất cả các file và thư mục con bên trong) sang một vị trí mới, hoặc đổi tên của thư mục đó ngay tại vị trí hiện tại trên ổ cứng.
@@ -6,7 +10,7 @@ Tương tự như thao tác với tệp tin, hành động này sẽ cắt hẳn
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Source Folder: Đường dẫn tuyệt đối của thư mục nguồn cần di chuyển hoặc cần đổi tên (Ví dụ: `D:\GPM_Data\old_name`).
 * Destination Folder: Đường dẫn tuyệt đối của thư mục đích nơi chuyển đến, hoặc đường dẫn chứa tên thư mục mới sau khi đổi (Ví dụ: `E:\Backup_Data\old_name` hoặc `D:\GPM_Data\new_name`).

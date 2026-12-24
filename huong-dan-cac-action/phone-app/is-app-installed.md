@@ -8,7 +8,7 @@ Is app installed là hành động kiểm tra xem một ứng dụng (theo tên 
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/Y3fCTzU9M4U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Package name: Tên gói (package name) của ứng dụng cần kiểm tra, ví dụ Facebook là `com.facebook.katana`.
 * Output Variable Name: Tên biến lưu kết quả trả về dạng đúng/sai (`true` nếu ứng dụng đã được cài, `false` nếu chưa). Dùng biến này trong khối If để quyết định bước tiếp theo.

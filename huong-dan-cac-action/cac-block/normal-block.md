@@ -1,5 +1,5 @@
 ---
-description: Khối lệnh tuần tự (Normal block)
+description: Gom nhiều action thành một nhóm, chạy lần lượt từ trên xuống.
 ---
 
 # Normal block

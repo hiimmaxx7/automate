@@ -1,3 +1,7 @@
+---
+description: Dừng kịch bản ngay tại đây.
+---
+
 # Stop
 
 Stop là hành động dùng để dừng ngay lập tức kịch bản đang chạy tại vị trí đó.

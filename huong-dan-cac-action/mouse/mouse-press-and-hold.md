@@ -1,3 +1,7 @@
+---
+description: Nhấn giữ chuột trái, dùng để kéo thả.
+---
+
 # Mouse press and hold
 
 Mouse press and hold là hành động ra lệnh cho con trỏ chuột thực hiện thao tác ấn nút chuột trái xuống và duy trì trạng thái nhấn giữ đó (chưa thả ra). Hành động này thường không đứng độc lập mà đóng vai trò là bước khởi đầu cho các thao tác phức tạp mô phỏng hành vi của người dùng thật.
@@ -11,7 +15,7 @@ Tương tự như các hành động tương tác chuột khác, bạn có thể
 * Theo XPath: Di chuyển đến tâm của phần tử được chỉ định bởi đường dẫn XPath trên trang web rồi nhấn giữ.
 * Theo tọa độ: Di chuyển đến điểm ảnh cố định x,y hoặc truyền biến gộp tọa độ (Ví dụ biến `$pos` có dạng `900,800` thu được từ hành động Image search) để thực hiện nhấn giữ.
 
-#### Ứng dụng thực tế:
+#### Ứng dụng thực tế
 
 Hành động này là một mắt xích bắt buộc khi bạn muốn thực hiện chuỗi thao tác Kéo và thả (Drag and Drop):
 

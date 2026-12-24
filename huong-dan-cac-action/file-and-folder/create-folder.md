@@ -1,3 +1,7 @@
+---
+description: Tạo thư mục mới trên máy.
+---
+
 # Create folder
 
 Create folder là hành động dùng để khởi tạo một thư mục (folder) mới hoàn toàn trên ổ cứng máy tính theo đường dẫn được chỉ định.
@@ -9,7 +13,7 @@ Hành động này sở hữu cơ chế vận hành thông minh và an toàn:
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Folder Path: Đường dẫn tuyệt đối dẫn đến thư mục bạn muốn khởi tạo (Ví dụ: `D:\GPM_Softwares\Data_Crawler`).
 

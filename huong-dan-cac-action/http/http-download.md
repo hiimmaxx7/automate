@@ -1,12 +1,12 @@
 ---
-description: Tải xuống một file về máy tính thông qua giao thức HTTP.
+description: Tải một file từ link về máy.
 ---
 
 # HTTP Download
 
 HTTP Download là hành động nâng cao dùng để tải trực tiếp một tệp tin (như hình ảnh, video, file tài liệu, file zip...) từ một đường dẫn trực tuyến (URL) về lưu trữ trên máy tính của bạn mà không cần phải mở trình duyệt để nhấn nút Download thủ công.
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * URL: Địa chỉ đường dẫn trực tuyến dẫn thẳng đến tệp tin cần tải về (Ví dụ: `https://example.com/images/avatar.jpg`).
 * Save Path: Đường dẫn tuyệt đối trên máy tính nơi bạn muốn lưu tệp tin sau khi tải về, bao gồm cả tên file và đuôi định dạng (Ví dụ: `D:\GPM_Data\downloads\avatar.jpg`).

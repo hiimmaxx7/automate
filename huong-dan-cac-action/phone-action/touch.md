@@ -8,7 +8,7 @@ Touch là hành động chạm (tap) lên màn hình thiết bị điện thoạ
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/WhRCpYVeagA).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Touch type: Cách xác định điểm chạm:
   * `Touch by Xpath`: chạm vào phần tử theo XPath.

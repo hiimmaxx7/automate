@@ -1,3 +1,7 @@
+---
+description: Mở thêm một tab mới.
+---
+
 # New tab
 
 New tab là hành động điều khiển trình duyệt tự động mở thêm một thẻ (tab) trống mới trong Profile đang chạy, tương tự như việc bạn nhấn vào dấu cộng `+` trên thanh tab của trình duyệt.

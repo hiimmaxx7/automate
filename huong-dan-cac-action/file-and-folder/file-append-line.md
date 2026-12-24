@@ -1,3 +1,7 @@
+---
+description: Ghi thêm một dòng vào cuối file txt.
+---
+
 # File append line
 
 File append line là hành động dùng để chèn thêm một dòng chữ mới vào vị trí cuối cùng của một file định dạng `.txt`.
@@ -9,7 +13,7 @@ Khác với hành động ghi đè (File write all text), hành động này gi�
 * Nếu file chưa tồn tại: Hệ thống sẽ tự động tạo mới file `.txt` theo đường dẫn đã chỉ định rồi tiến hành chèn dòng chữ vào.
 * Nếu file đã tồn tại: Hệ thống giữ nguyên nội dung cũ, tự động xuống dòng ở cuối file và nối đuôi dòng dữ liệu mới vào.
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * File Path: Đường dẫn tuyệt đối dẫn đến file `.txt` muốn chèn thêm dữ liệu (Ví dụ: `D:\GPM\history_log.txt`).
 * Text: Nội dung văn bản (hoặc biến chứa văn bản) mà bạn muốn nối thêm vào cuối file.

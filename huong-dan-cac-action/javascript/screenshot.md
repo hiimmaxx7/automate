@@ -1,10 +1,14 @@
+---
+description: Chụp ảnh trang web đang mở.
+---
+
 # Screenshot
 
 Screenshot là hành động ra lệnh cho trình duyệt tự động chụp lại giao diện của trang web hiện tại. Hành động này rất hữu ích để bạn lưu trữ bằng chứng đã hoàn thành tác vụ, chụp mã QR Code, hoặc lưu lại giao diện lỗi khi kịch bản gặp sự cố để thuận tiện cho việc kiểm tra (Debug).
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/c3gYFS7IIr4).
 
-#### Các tham số cấu hình:
+#### Tham số cấu hình
 
 * Output path: Đường dẫn tuyệt đối tới thư mục trên máy tính mà bạn muốn dùng để chứa bức ảnh sau khi chụp (Ví dụ: `D:\GPM_Automate\Screenshots`).
 * File name: Tên của tệp tin ảnh mà bạn muốn đặt (Ví dụ: `success_evidence.png`). Bạn có thể truyền các biến động như mã số tài khoản hoặc thời gian vào đây để tránh file sau đè lên file trước.

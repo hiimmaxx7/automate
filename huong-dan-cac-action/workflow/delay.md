@@ -1,5 +1,5 @@
 ---
-description: Dừng chờ trong 1 khoảng thời gian.
+description: Chờ một lúc rồi mới chạy action tiếp theo.
 ---
 
 # Delay
@@ -8,7 +8,7 @@ Delay là hành động dùng để tạm dừng kịch bản trong một khoả
 
 Hành động này hỗ trợ cơ chế dừng ngẫu nhiên (Random Delay) giúp mô phỏng chính xác thao tác như người dùng thật, giảm thiểu tối đa tần suất bị hệ thống/nền tảng quét hành vi tự động (Anti-bot).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Min (ms): Thời gian dừng chờ tối thiểu.
 * Max (ms): Thời gian dừng chờ tối đa.

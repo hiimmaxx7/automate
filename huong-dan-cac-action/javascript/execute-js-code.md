@@ -1,10 +1,14 @@
+---
+description: Chạy đoạn code JavaScript trên trang đang mở.
+---
+
 # Execute JS code
 
 Execute JS code là một hành động cực kỳ mạnh mẽ, cho phép bạn can thiệp sâu vào trình duyệt bằng cách chạy trực tiếp các đoạn mã JavaScript (JS) trên trang web hiện tại. Hành động này giúp bạn xử lý các thuật toán logic phức tạp, tính toán toán học, bóc tách dữ liệu nâng cao hoặc thực hiện các thao tác tương tác mà các khối lệnh No-code thông thường chưa hỗ trợ.
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/I4-kZ7repv8).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Path to js file or code: Bạn có thể viết/dán trực tiếp đoạn mã JavaScript vào ô này, hoặc nhập đường dẫn tuyệt đối tới một tệp tin `.js` đang lưu trên máy tính của bạn.
 * Output variable: Tên biến số của GPM Automate để hứng giá trị trả về sau khi đoạn code JS chạy xong.
@@ -16,6 +20,8 @@ Execute JS code là một hành động cực kỳ mạnh mẽ, cho phép bạn 
 3. Quy tắc nhúng biến Automate vào JS: Bạn hoàn toàn có thể gọi các biến đã lưu trước đó của GPM Automate vào trong khối mã JS bằng cú pháp `$tên_biến`.
    * Đối với biến dạng số (Number): Bạn có thể viết trực tiếp (Ví dụ: `const index = $index;`).
    * Đối với biến dạng chuỗi (String): Bạn bắt buộc phải bao bọc biến đó bằng dấu nháy đơn `'...'`, nháy kép `"..."`, hoặc chuẩn nhất là dấu backtick `` `...` `` để tránh bị vỡ định dạng code khi chuỗi có khoảng trắng hoặc ký tự đặc biệt, ví dụ: ``const str = `$postContent`;``.
+4. Code chạy xong là lấy kết quả luôn, không chờ: Đừng dùng `fetch()`, `async/await` hay `setTimeout` để lấy giá trị trả về, vì lúc đó GPM Automate đã đọc kết quả xong rồi (biến sẽ bị rỗng). Nếu code của bạn bấm nút hoặc gọi việc cần thời gian, hãy thêm action [Delay](../workflow/delay.md) ngay sau nó.
+5. Viết `return` ở ngoài cùng: Không bọc code trong hàm tự chạy kiểu `(function(){ ... })()` rồi `return` ở bên trong, vì như vậy kết quả không ra được biến. Cách đúng: `function layKetQua(){ ... } return layKetQua();`.
 
 #### Ví dụ thực tế: Trích xuất ký tự dựa trên vị trí (Index) chỉ định
 

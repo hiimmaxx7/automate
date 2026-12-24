@@ -1,3 +1,7 @@
+---
+description: Chờ đến khi một hình hiện ra trên màn hình.
+---
+
 # Wait to image
 
 Hành động này giúp tool tạm dừng và liên tục "canh" màn hình cho đến khi hình ảnh mục tiêu xuất hiện (hoặc hết thời gian chờ).

@@ -1,10 +1,14 @@
+---
+description: Vào hộp thư lấy mã xác nhận (OTP) hoặc link.
+---
+
 # Read mail code
 
 Read mail code là hành động nâng cao giúp kịch bản tự động đăng nhập vào hộp thư điện tử (Gmail, Outlook, Hotmail, Yahoo...) thông qua giao thức kết nối bảo mật IMAP. Hệ thống sẽ tự động quét thư mới nhất, tìm kiếm email từ người gửi chỉ định và trích xuất ra mã xác thực (OTP/Code) để điền vào trang web mà không cần bạn phải mở tab email lên thao tác thủ công.
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/c9384x0uWiI).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Email: Điền địa chỉ hộp thư cần đọc mã xác thực (Ví dụ: `gpm_user@gmail.com`).
 *   Password: Điền mật khẩu kết nối.
@@ -26,6 +30,8 @@ Read mail code là hành động nâng cao giúp kịch bản tự động đăn
      * _Code element attribute_: Điền từ khóa `text` nếu mã OTP nằm trực tiếp giữa hai thẻ (Ví dụ: `<h1>ABCDEF</h1>` ➔ Điền `text`). Hoặc điền _Tên thuộc tính_ nếu mã OTP nằm ẩn trong thuộc tính của thẻ (Ví dụ: `<h1 code="ABCDEF"></h1>` ➔ Điền `code`).
   3. Full (Cả nội dung Email): Tùy chọn nâng cao cho phép hệ thống bốc toàn bộ mã nguồn văn bản/HTML của toàn bộ email trả về gán vào biến. Từ đó, bạn có thể truyền biến này qua hành động Regex hoặc Execute JS code để tự viết thuật toán bóc tách linh hoạt theo ý muốn (Phù hợp cho các loại mail có cấu trúc OTP siêu phức tạp).
 * Output variable: Tên biến lưu lại chuỗi mã xác thực (hoặc nội dung toàn bộ email) sau khi lấy thành công để truyền vào hành động nhập liệu tiếp theo.
+
+> ⚠️ Lưu ý: Hành động này không tự chờ mail về. Mail thường đến chậm vài giây đến vài chục giây, nên bạn hãy đặt một action [Delay](../workflow/delay.md) trước Read mail code (ví dụ 15–30 giây) để chắc chắn mail đã về rồi mới đọc.
 
 #### Hướng dẫn cách Bật Xác minh 2 bước (2FA) và Lấy Mật khẩu ứng dụng (App Password) cho Gmail
 

@@ -1,3 +1,7 @@
+---
+description: Tự báo lỗi và dừng kịch bản.
+---
+
 # Throw
 
 Throw là hành động dùng để chủ động bắn ra một thông báo lỗi (Exception) do bạn tự định nghĩa và dừng ngay lập tức luồng kịch bản hiện tại.

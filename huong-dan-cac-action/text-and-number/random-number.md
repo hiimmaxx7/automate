@@ -1,3 +1,7 @@
+---
+description: Lấy một số ngẫu nhiên trong khoảng bạn chọn.
+---
+
 # Random number
 
 Random number là hành động dùng để tạo ra một số nguyên ngẫu nhiên nằm trong khoảng từ giá trị tối thiểu đến giá trị tối đa được thiết lập, sau đó lưu kết quả vào một biến đầu ra.
@@ -6,7 +10,7 @@ Hành động này thường được dùng để tạo dữ liệu giả lập 
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/nlEQsaxawt4).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Min: Giá trị số nhỏ nhất có thể nhận được.
 * Max: Giá trị số lớn nhất có thể nhận được.

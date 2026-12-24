@@ -1,3 +1,7 @@
+---
+description: Bỏ qua lượt này, sang lượt lặp tiếp theo.
+---
+
 # Next loop
 
 Next loop là hành động dùng để dừng ngay lập tức các hành động phía sau nó trong lượt lặp hiện tại, bỏ qua phần code còn lại của khối lặp (For hoặc While) để nhảy ngay sang lượt lặp tiếp theo.

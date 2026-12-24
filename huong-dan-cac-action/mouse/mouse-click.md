@@ -1,5 +1,5 @@
 ---
-description: Click chuột vào một element.
+description: Click chuột vào một nút hoặc vị trí trên trang.
 ---
 
 # Mouse click

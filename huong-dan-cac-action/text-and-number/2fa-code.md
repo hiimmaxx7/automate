@@ -1,3 +1,7 @@
+---
+description: Tạo mã 2FA 6 số từ khoá bí mật, giống Google Authenticator.
+---
+
 # 2FA code
 
 2FA code là hành động dùng để tự động tạo ra mã xác thực 2 lớp dạng 6 số biến động theo thời gian (giống như ứng dụng Google Authenticator hay Authy trên điện thoại) từ một mã bảo mật gốc được cung cấp.
@@ -6,7 +10,7 @@ Hành động này cực kỳ quan trọng trong các kịch bản MMO, giúp t�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/nlEQsaxawt4).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Secret key: Mã bảo mật gốc (Chuỗi ký tự dạng chữ và số dài, thường được cấp khi bạn bật tính năng bảo mật 2 lớp trên các website).
 * Output variable: Tên biến lưu mã xác thực 6 số được sinh ra.

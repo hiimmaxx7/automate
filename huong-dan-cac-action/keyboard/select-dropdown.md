@@ -1,3 +1,7 @@
+---
+description: Chọn một mục trong danh sách thả xuống.
+---
+
 # Select dropdown
 
 Select dropdown là hành động ra lệnh cho trình duyệt tự động lựa chọn một giá trị cụ thể trong danh sách menu thả xuống.
@@ -8,7 +12,7 @@ Select dropdown là hành động ra lệnh cho trình duyệt tự động lự
 >
 > Với các ô dropdown thế hệ mới được dựng tùy biến từ các thẻ `<div>` hoặc `<span>` (như giao diện của một số mạng xã hội hiện đại), hành động này sẽ không có tác dụng. Trong trường hợp đó, bạn cần xử lý bằng cách: Dùng lệnh Mouse click ấn vào ô dropdown để danh sách xổ ra ➔ Dùng tiếp một lệnh Mouse click thứ hai để bấm vào giá trị cần chọn dựa theo XPath của dòng đó.
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * XPath: Đường dẫn mã định danh (XPath) dẫn thẳng vào thẻ `<select>` trên trang web (Ví dụ: `(//select)[1]`.
 * Select text: Điền dựa theo phần chữ hiển thị công khai trên màn hình (Ví dụ: `<option value="VN">Việt Nam</option>` ➔ Điền giá trị là `Việt Nam`).

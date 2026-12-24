@@ -1,3 +1,7 @@
+---
+description: Hỏi ChatGPT ngay trong kịch bản và lấy câu trả lời ra biến.
+---
+
 # ChatGPT
 
 Chat GPT là hành động tích hợp sẵn giúp kịch bản của bạn có thể giao tiếp trực tiếp với các mô hình ngôn ngữ lớn của OpenAI thông qua giao thức API. Hành động này biến kịch bản Automation trở nên thông minh vượt trội nhờ khả năng tự động xử lý ngôn ngữ tự nhiên, dịch thuật, tóm tắt văn bản, trích xuất thông tin, hoặc tự động sáng tạo nội dung bài viết ngay trong luồng chạy.
@@ -37,7 +41,7 @@ Truy cập mục Models trên trang Platform của OpenAI để xem danh sách t
 | gpt-4o                       | Model thông minh nhất hiện tại, xử lý các logic toán học, lập trình hoặc viết content chuyên sâu vô cùng xuất sắc nhưng chi phí cao hơn. |
 | gpt-3.5-turbo                | Model truyền thống, độ thông minh ở mức cơ bản, xử lý tốt các bài toán dịch thuật hoặc dọn dẹp văn bản đơn giản.                         |
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * GPT API: Điền mã khóa bí mật (Secret Key API) được khởi tạo từ trang quản lý tài khoản OpenAI của bạn (Chuỗi thường có định dạng bắt đầu bằng `sk-...`).
 * GPT Model: Điền tên mã định danh của mô hình trí tuệ nhân tạo mà bạn muốn sử dụng, ví dụ: `gpt-3.5-turbo`, `gpt-3.5-turbo-0125`, `gpt-4o`...

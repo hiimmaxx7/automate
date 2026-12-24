@@ -1,3 +1,7 @@
+---
+description: Cuộn trang ngẫu nhiên cho giống người thật.
+---
+
 # Random scroll
 
 Random scroll là hành động ra lệnh cho trình duyệt thực hiện việc cuộn màn hình lên hoặc xuống với một khoảng cách và tốc độ hoàn toàn ngẫu nhiên. Hành động này không có bất kỳ tham số cấu hình nào kèm theo.

@@ -1,5 +1,5 @@
 ---
-description: Một số biến mặc định được dùng trong Automate
+description: Các biến có sẵn, dùng luôn không cần tạo.
 ---
 
 # 📦Một số biến mặc định

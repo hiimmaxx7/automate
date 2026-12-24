@@ -8,7 +8,7 @@ Uninstall app là hành động gỡ bỏ hoàn toàn một ứng dụng khỏi 
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/Y3fCTzU9M4U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Package name: Tên gói của ứng dụng cần gỡ, ví dụ `com.facebook.katana`.
 

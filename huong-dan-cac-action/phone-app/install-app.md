@@ -8,7 +8,7 @@ Install app là hành động đẩy và cài đặt một file ứng dụng And
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/Y3fCTzU9M4U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Install file (.apk): Đường dẫn tới file `.apk` trên máy tính cần cài vào thiết bị (ví dụ: `D:\Facebook_573.0.0.37.74_APKPure.apk`). Có thể nhập trực tiếp đường dẫn hoặc truyền vào một biến chứa đường dẫn file.
 

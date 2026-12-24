@@ -1,3 +1,7 @@
+---
+description: Đưa một đoạn chữ vào bộ nhớ copy để dán ra chỗ khác.
+---
+
 # Set clipboard text
 
 Set clipboard text là hành động dùng để gán (ghi) một chuỗi văn bản hoặc giá trị của một biến vào bộ nhớ tạm (Clipboard) của hệ điều hành. Hành động này tương đương với thao tác bôi đen chữ rồi nhấn phím tắt Copy (`Ctrl + C`) trên máy tính.
@@ -6,7 +10,7 @@ Hành động này thường được sử dụng làm bước đệm trước k
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/OLHoUtANkXw).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Text: Nội dung văn bản thô (hoặc biến chứa dữ liệu) mà bạn muốn nạp vào bộ nhớ tạm.
 

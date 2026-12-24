@@ -1,3 +1,7 @@
+---
+description: Đếm xem trên trang có bao nhiêu phần tử giống nhau.
+---
+
 # Count element
 
 Hành động này giúp tool quét trên trang web xem có bao nhiêu mục khớp với cái "tên" (XPath) mà bạn đã cung cấp, sau đó lưu con số tổng cộng đó vào một biến.
@@ -6,7 +10,7 @@ Hành động này giúp tool quét trên trang web xem có bao nhiêu mục kh�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/AwlJt1TG80U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * XPath: Đường dẫn mã định danh (XPath) của tập hợp các phần tử bạn muốn đếm số lượng trên giao diện trang web.
 * Output variable: Tên biến số để lưu lại kết quả số lượng đếm được (Trả về một số nguyên: `0`, `1`, `2`, `3`,...).

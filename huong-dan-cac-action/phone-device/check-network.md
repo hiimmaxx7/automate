@@ -8,7 +8,7 @@ Check network là hành động kiểm tra thiết bị có đang kết nối đ
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/CY9salGJqBw).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Output Variable Name: Tên biến lưu kết quả kiểm tra kết nối (có mạng / không có mạng). Dùng biến này trong khối If để xử lý tương ứng.
 

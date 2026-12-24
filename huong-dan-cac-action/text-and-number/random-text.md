@@ -1,3 +1,7 @@
+---
+description: Tạo một chuỗi chữ và số ngẫu nhiên.
+---
+
 # Random text
 
 Random text là hành động dùng để tự động tạo ra một chuỗi ký tự ngẫu nhiên (bao gồm chữ cái và chữ số) với độ dài tùy chọn, sau đó lưu vào một biến đầu ra (Output variable).
@@ -6,7 +10,7 @@ Hành động này thường được sử dụng để tạo mật khẩu mới
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/nlEQsaxawt4).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Text Length: Độ dài (số lượng ký tự) của chuỗi văn bản ngẫu nhiên mà bạn muốn tạo ra.
 

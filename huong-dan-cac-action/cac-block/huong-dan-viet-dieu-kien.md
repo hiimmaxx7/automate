@@ -1,8 +1,5 @@
 ---
-description: >-
-  Khi sử dụng các khối điều hướng như If, Else if, hoặc While, bạn cần thiết lập
-  một biểu thức điều kiện để hệ thống kiểm tra lúc chạy. Biểu thức này sẽ trả về
-  kết quả Đúng (true) hoặc Sai (false).
+description: Cách viết điều kiện cho If, Else if và While.
 ---
 
 # Hướng dẫn viết Điều kiện
@@ -37,6 +34,10 @@ description: >-
   * _Ví dụ_: `!"AB" contains "ABCD"` ➡️ `true`
 * `contains "B"` (Khi đứng một mình trước B): Kiểm tra xem biến hoặc chuỗi cần xét có phải là chuỗi rỗng hay không.
   * _Kết quả_: Trả về `true` nếu rỗng, và `false` nếu có chứa dữ liệu.
+
+> 💡 `contains` phân biệt chữ hoa và chữ thường: `"Hello" contains "hello"` cho ra `false`.
+>
+> ⚠️ Khi ghép `!contains` với `&&` hoặc `||` trong cùng một dòng, kịch bản có thể báo lỗi `Unexpected token '!'`. Lúc đó hãy dùng `contains` (không có dấu `!`) rồi tách thành If / Else lồng nhau.
 
 #### 4. Hàm kiểm tra phần tử trên giao diện (Element)
 

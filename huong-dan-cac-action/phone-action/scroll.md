@@ -8,7 +8,7 @@ Scroll là hành động cuộn/vuốt màn hình thiết bị điện thoại. 
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/WhRCpYVeagA).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * Scroll type: Kiểu cuộn:
   * `By direction`: cuộn theo hướng cố định.

@@ -1,3 +1,7 @@
+---
+description: Đóng hết các tab, chỉ giữ lại một tab.
+---
+
 # Close all tab
 
 Close all tab là hành động ra lệnh cho trình duyệt tiến hành dọn dẹp và tắt hàng loạt các thẻ đang mở, chỉ giữ lại duy nhất thẻ đầu tiên (tab có index = `0`) trên thanh điều hướng. Hành động này không có tham số cấu hình nào kèm theo.

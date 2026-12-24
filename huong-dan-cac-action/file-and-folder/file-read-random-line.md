@@ -1,3 +1,7 @@
+---
+description: Lấy ngẫu nhiên một dòng trong file txt.
+---
+
 # File read random line
 
 File read random line là hành động dùng để mở một file văn bản `.txt` có sẵn, tự động bốc ngẫu nhiên một dòng bất kỳ trong file đó, sau đó lưu nội dung dòng bốc được vào một biến đầu ra.
@@ -6,7 +10,7 @@ Hành động này cực kỳ hữu ích khi bạn nuôi tài khoản mạng xã
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * File Path: Đường dẫn tuyệt đối dẫn đến file `.txt` chứa danh sách dữ liệu có sẵn trên máy tính.
 * Output variable: Tên biến lưu nội dung dòng ngẫu nhiên vừa bốc được.

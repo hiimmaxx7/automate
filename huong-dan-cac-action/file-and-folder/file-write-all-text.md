@@ -1,3 +1,7 @@
+---
+description: Ghi nội dung vào file txt (ghi đè nội dung cũ).
+---
+
 # File write all text
 
 File write all text là hành động dùng để ghi một chuỗi văn bản vào một file định dạng `.txt` trên máy tính.
@@ -9,7 +13,7 @@ Hành động này sở hữu cơ chế vận hành đặc biệt (ghi đè và 
 * Nếu file chưa tồn tại: Hệ thống sẽ tự động tạo mới file `.txt` theo đường dẫn đã chỉ định rồi ghi nội dung vào.
 * Nếu file đã tồn tại: Hệ thống sẽ xóa sạch toàn bộ nội dung cũ đang có trong file và ghi đè nội dung mới vào.
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * File Path: Đường dẫn tuyệt đối dẫn đến file `.txt` muốn ghi dữ liệu (Ví dụ: `D:\GPM\status.txt`).
 * Text: Nội dung văn bản thô (hoặc biến chứa văn bản) mà bạn muốn ghi vào file.

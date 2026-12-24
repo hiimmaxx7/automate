@@ -1,3 +1,7 @@
+---
+description: Lấy chữ đang hiện trên một phần tử của trang.
+---
+
 # Get element text
 
 Hành động này giúp tool "đọc" và lấy toàn bộ chữ hiển thị trên một phần tử (như nội dung bài viết, tiêu đề, giá tiền, hay tên tài khoản) rồi lưu vào một biến để bạn sử dụng.
@@ -6,7 +10,7 @@ Hành động này giúp tool "đọc" và lấy toàn bộ chữ hiển thị t
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/AwlJt1TG80U).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * XPath: Đường dẫn mã định danh (XPath) của phần tử chứa đoạn văn bản cần lấy trên giao diện trang web.
 * Output variable: Tên biến số để lưu lại nội dung văn bản sau khi bóc tách thành công.

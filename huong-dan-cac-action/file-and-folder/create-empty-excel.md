@@ -1,3 +1,7 @@
+---
+description: Tạo một file Excel trống mới.
+---
+
 # Create empty excel
 
 Create empty excel là hành động dùng để khởi tạo một file Excel hoàn toàn mới (định dạng `.xlsx`) và trống rỗng tại một đường dẫn được chỉ định trên máy tính của bạn.
@@ -6,7 +10,7 @@ Hành động này thường được đặt ở đầu kịch bản để chu�
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/EH7olDLAb9c).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * File Path: Đường dẫn tuyệt đối bao gồm cả tên file và đuôi `.xlsx` nơi bạn muốn tạo file (Ví dụ: `D:\GPM\data_crawler.xlsx`).
 

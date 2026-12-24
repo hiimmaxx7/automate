@@ -8,7 +8,7 @@ Get element data là hành động lấy dữ liệu (một thuộc tính cụ t
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/WhRCpYVeagA).
 
-#### Giải thích các tham số cấu hình:
+#### Tham số cấu hình
 
 * XPath: XPath của phần tử cần lấy dữ liệu, ví dụ `//node[@resource-id="com.android.chrome:id/url_bar"]`. Xem cách lấy XPath tại [Hướng dẫn xác định XPath & toạ độ](../phone-action/huong-dan-xac-dinh-xpath-va-toa-do.md).
 * Attribute name: Tên thuộc tính cần lấy, ví dụ `resource-id`, `text`, `content-desc`, `class`, `bounds`...

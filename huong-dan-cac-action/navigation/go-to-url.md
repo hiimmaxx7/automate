@@ -1,3 +1,7 @@
+---
+description: Mở một trang web theo đường link.
+---
+
 # Go to URL
 
 Hành động này ra lệnh cho trình duyệt đi thẳng đến một trang web theo đường dẫn (URL) mà bạn đã chỉ định.
@@ -6,7 +10,7 @@ Hành động này ra lệnh cho trình duyệt đi thẳng đến một trang w
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/a9qNt96X1SM).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 *   URL: Địa chỉ chính xác của trang web bạn muốn mở.
 

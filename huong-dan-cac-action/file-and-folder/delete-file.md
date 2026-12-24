@@ -1,5 +1,5 @@
 ---
-description: Xoá file theo đường dẫn File Path.
+description: Xoá một file khỏi máy.
 ---
 
 # Delete file
@@ -10,7 +10,7 @@ Delete file là hành động dùng để xóa bỏ hoàn toàn một tệp tin 
 
 > ⚠️ Lưu ý quan trọng: Tệp tin bị xóa bằng hành động này sẽ biến mất vĩnh viễn và không nằm trong Thùng rác (Recycle Bin) của Windows. Do đó, bạn cần chắc chắn về đường dẫn trước khi thực thi để tránh xóa nhầm dữ liệu quan trọng.
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * File Path: Đường dẫn tuyệt đối dẫn đến file cần xóa trên máy tính (Ví dụ: `D:\data\temp_cookie.txt`).
 

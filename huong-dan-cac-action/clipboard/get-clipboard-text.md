@@ -10,7 +10,7 @@ Hành động này cực kỳ linh hoạt khi bạn cần phối hợp xử lý 
 
 🎥 Xem thêm video hướng dẫn: [Tại đây](https://youtu.be/OLHoUtANkXw).
 
-#### Tham số cấu hình:
+#### Tham số cấu hình
 
 * Output variable: Tên biến lưu chuỗi văn bản lấy ra từ bộ nhớ tạm.
 

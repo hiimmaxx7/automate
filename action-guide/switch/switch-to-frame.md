@@ -1,3 +1,7 @@
+---
+description: 进入 iframe（嵌入框架）中进行操作。
+---
+
 # Switch to frame
 
 在网页设计结构中，Iframe（内联框架）被理解为一个独立的浏览器窗口，嵌入在另一个网页内部。

@@ -1,3 +1,7 @@
+---
+description: 从 txt 文件中随机取一行。
+---
+
 # File read random line
 
 File read random line 是用于打开一个现有的 `.txt` 文本文件的操作,自动从该文件中随机抽取任意一行,然后将抽取到的该行内容保存到一个输出变量中。
@@ -6,8 +10,7 @@ File read random line 是用于打开一个现有的 `.txt` 文本文件的操�
 
 🎥 观看更多教学视频:[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数:
-
+#### 配置参数
 * File Path:指向计算机上包含现有数据列表的 `.txt` 文件的绝对路径。
 * Output variable:用于保存刚抽取到的随机行内容的变量名称。
 

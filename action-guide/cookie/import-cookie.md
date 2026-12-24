@@ -1,9 +1,12 @@
+---
+description: 导入已有的 Cookie，无需登录即可直接进入账号。
+---
+
 # Import cookie
 
 Import cookie 是将现有的字符串或结构化 cookie 数据文件加载到浏览器中的操作，使账号自动进入登录成功状态，而无需填写用户名/密码。
 
-#### 配置参数：
-
+#### 配置参数
 * Cookie file：指向包含 cookie 结构的 `.json` 文件的绝对路径（或直接传入数据变量）。
 * 结构格式：必须是标准的 JSON 格式。
 

@@ -1,5 +1,5 @@
 ---
-description: 在网页上输入一段内容。
+description: 在网页上输入文字或按键。
 ---
 
 # Key press
@@ -17,8 +17,7 @@ Key press 是模拟键盘操作的动作，允许您输入文本、按下单个�
    * _系统支持的按键列表_：Alt, ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Backspace, Cancel, Clear, Command, Control, Decimal, Delete, Divide, Down, End, Enter, Equal, Escape, F1 到 F12, Help, Home, Insert, Left, LeftAlt, LeftControl, LeftShift, Meta, Multiply, Null, NumberPad0 到 NumberPad9, PageDown, PageUp, Pause, Return, Right, Semicolon, Separator, Shift, Space, Subtract, Tab, Up, ZenkakuHankaku。
 3. Text：在输入框中输入或粘贴一段文本（字符串）。
 
-#### 配置参数：
-
+#### 配置参数
 * KEY：交互内容输入框。
   * 如果选择 Text 类型：输入您想要输入的文本内容。
   * 如果选择 Single key 或 Combo key 类型：请准确输入支持列表中的按键名称。对于组合键，各按键之间必须紧密书写并用 `+` 符号连接（例如：`Control+A` 表示全选，`Control+Shift+Delete` 表示清除历史记录）。

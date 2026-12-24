@@ -1,11 +1,14 @@
+---
+description: 把文件复制到其他位置。
+---
+
 # Copy file
 
 Copy file 是用于将一个文件从硬盘上的某个位置复制到另一个位置的操作。此操作会在目标位置创建一个全新的副本,同时保留原始位置的原始文件。
 
 🎥 查看更多教学视频:[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数:
-
+#### 配置参数
 * Source File:需要复制的源文件的绝对路径(例如:`D:\data\template.xlsx`)。
 * Destination File:复制到的目标文件的绝对路径(例如:`D:\backup\report_2026.xlsx`)。
 

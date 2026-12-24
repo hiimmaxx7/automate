@@ -1,3 +1,7 @@
+---
+description: 在当前脚本中调用另一个脚本运行。
+---
+
 # Call workflow
 
 Call Workflow 是一个动作,允许正在运行的脚本(父 Workflow)调用并执行系统中已创建好的另一个脚本(子 Workflow)。这是一个强大的工具,可以将复杂的流程拆分为独立管理的模块,有助于优化自动化逻辑的重复使用。
@@ -6,8 +10,7 @@ Call Workflow 是一个动作,允许正在运行的脚本(父 Workflow)调用并
 
 > ⚠️ 请注意,Test action 功能对 Call workflow 不起作用。
 
-#### 配置参数:
-
+#### 配置参数
 • Reference file:从您的子 workflow 列表中选择。
 
 #### 运行机制:

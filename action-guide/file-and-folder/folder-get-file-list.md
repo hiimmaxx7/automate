@@ -1,3 +1,7 @@
+---
+description: 获取文件夹中的文件列表。
+---
+
 # Folder get file list
 
 Folder get file list 是用于扫描计算机上某个文件夹的操作，它会收集该文件夹内所有文件的路径，然后将全部结果保存到输出变量的一个数组（array）列表中。

@@ -1,3 +1,7 @@
+---
+description: 在脚本中直接向 DeepSeek 提问，比 ChatGPT 更便宜。
+---
+
 # DeepSeek
 
 DeepSeek 是内置的集成 action,可帮助您的 GPM Automate 脚本直接连接到 DeepSeek 的 API 系统。凭借超低成本以及极其强大的逻辑思维、编程和语言处理能力等突出优势,该 action 是 Chat GPT 之外的完美替代方案或补充,用于自动化内容创建、数据分析或智能文本处理等任务。

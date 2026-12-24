@@ -1,11 +1,14 @@
+---
+description: 把 txt 文件的全部内容读入一个变量。
+---
+
 # File read all text
 
 File read all text 是用于一次性完整读取 `.txt` 格式文本文件内容的动作。文件内部的所有数据将以单一字符串（string）形式返回，并保存到输出变量（Output variable）中。
 
 🎥 观看更多教程视频：[点击此处](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数：
-
+#### 配置参数
 * File Path：需要读取的 `.txt` 文件的绝对路径（例如：`D:\data\content.txt`）。
 * Output variable：用于保存刚读取到的字符串结构的变量名称。
 

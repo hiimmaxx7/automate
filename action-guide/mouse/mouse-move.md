@@ -1,3 +1,7 @@
+---
+description: 把鼠标移动到页面上的某个位置。
+---
+
 # Mouse move
 
 ### 移动鼠标指针的动作（Mouse move）

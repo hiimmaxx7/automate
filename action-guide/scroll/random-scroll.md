@@ -1,3 +1,7 @@
+---
+description: 像真人一样随机滚动页面。
+---
+
 # Random scroll
 
 Random scroll 是命令浏览器以完全随机的距离和速度向上或向下滚动屏幕的操作。此操作不附带任何配置参数。

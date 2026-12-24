@@ -1,13 +1,12 @@
 ---
-description: 通过 HTTP 协议将文件下载到计算机上。
+description: 从链接下载文件到电脑。
 ---
 
 # HTTP Download
 
 HTTP Download 是一个高级动作，用于直接从在线链接（URL）下载文件（如图片、视频、文档文件、zip 文件等）并保存到您的计算机中，而无需打开浏览器手动点击下载按钮。
 
-#### 配置参数：
-
+#### 配置参数
 * URL：直接指向要下载文件的在线链接地址（例如：`https://example.com/images/avatar.jpg`）。
 * Save Path：计算机上您想保存下载后文件的绝对路径，包括文件名和文件扩展名（例如：`D:\GPM_Data\downloads\avatar.jpg`）。
 * Headers：随请求附带发送的附加信息，用于身份验证访问权限或在服务器要求时模拟浏览器（例如：`User-Agent: Mozilla/5.0...` 或 `Authorization: Bearer $token`）。如果下载的是公开文件，您可以将此项留空。

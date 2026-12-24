@@ -1,3 +1,7 @@
+---
+description: 从电脑上删除整个文件夹。
+---
+
 # Delete folder
 
 Delete folder 是用于根据指定路径将文件夹从计算机硬盘中彻底删除的操作。执行时，该操作会扫描并删除文件夹内部的所有文件以及所有子文件夹。
@@ -6,8 +10,7 @@ Delete folder 是用于根据指定路径将文件夹从计算机硬盘中彻底
 
 🎥 查看更多教学视频：[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数：
-
+#### 配置参数
 * Folder Path：指向计算机上需要删除的文件夹的绝对路径（例如：`D:\GPM_Data\temp_cache`）。
 
 #### 实际示例：Workflow 运行完成后自动清理缓存（Cache）文件夹

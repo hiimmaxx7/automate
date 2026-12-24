@@ -1,3 +1,7 @@
+---
+description: 读取 txt 文件，每一行变成一个元素。
+---
+
 # File read all lines
 
 File read all lines 是用于读取一个 `.txt` 文本文件的操作,并自动将文件中的每一行拆分为一个单独的元素,然后将全部内容保存到输出变量中的一个数组(array)里。

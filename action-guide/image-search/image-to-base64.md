@@ -1,3 +1,7 @@
+---
+description: 把图片文件转换成文字字符串，方便通过 API 发送。
+---
+
 # Image to Base64
 
 此操作可帮助您将计算机上的图片文件编码为一长串文本字符（Base64 字符串）。
@@ -6,8 +10,7 @@
 
 🎥 查看更多教学视频：[点击这里](https://youtu.be/xWu0g35YTGo)。
 
-#### 配置参数：
-
+#### 配置参数
 * Image Path：需要转换的计算机上图片文件的绝对路径（例如：`D:\GPM_Data\captcha.png`）。
 * Output variable：编码成功后用于保存 Base64 字符串的变量名称。
 

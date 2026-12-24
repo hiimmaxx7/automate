@@ -1,13 +1,12 @@
 ---
-description: 将数据写入 google sheet
+description: 向 Google Sheet 写入数据。
 ---
 
 # Write google sheet
 
 Write google sheet 是一个操作,用于指示自动化脚本连接您的 Google Drive 账户,以覆盖或插入新内容到在线 Google Sheets 文件中的特定单元格。
 
-#### 配置参数:
-
+#### 配置参数
 * Credential file: 选择 Google 账户身份验证文件(`.json` 文件)。这是授予 GPM Automate 连接、验证并执行向您的 Google Sheet 写入内容命令的安全凭证。
   * _创建文件指南_: 请在此处查看视频教程:&#x20;
 * File ID: 需要交互的 Google Sheets 文件的唯一标识符(从该文件的 URL 路径中位于 `/d/` 和 `/edit` 之间的字符串中获取)。

@@ -1,6 +1,5 @@
 ---
-description: >-
-  Increase variable 用于将一个数值（在 Increase by 中指定）加到一个变量中。
+description: 增加数字变量的值。
 ---
 
 # Increase variable

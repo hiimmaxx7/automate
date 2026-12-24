@@ -1,11 +1,14 @@
+---
+description: 向 API 或其他网站发送请求并取回结果。
+---
+
 # HTTP Request
 
 ### 发送网络请求的操作（HTTP Request）
 
 HTTP Request 是一种高级操作，用于直接从脚本向服务器系统（Server）、第三方 API 或网站发送网络请求，而无需打开浏览器界面进行手动操作。此操作可以将数据处理速度优化提升数十倍。
 
-#### 配置参数说明：
-
+#### 配置参数
 * URL：需要交互的服务器上资源或 API 的地址路径（例如：`[https://api.telegram.org/bot.../sendMessage](https://api.telegram.org/bot.../sendMessage)`）。
 * Method：用于定义执行操作的通信方式：
   * `GET`：从服务器获取（读取）数据。

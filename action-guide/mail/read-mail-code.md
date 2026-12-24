@@ -1,11 +1,14 @@
+---
+description: 进入邮箱获取验证码（OTP）或链接。
+---
+
 # Read mail code
 
 Read mail code 是高级操作，可帮助脚本自动通过安全的 IMAP 连接协议登录电子邮箱（Gmail、Outlook、Hotmail、Yahoo...）。系统将自动扫描最新邮件，查找来自指定发件人的邮件，并提取验证码（OTP/Code）以填入网页，而无需您手动打开邮箱标签页进行操作。
 
 🎥 查看更多教学视频：[点击这里](https://youtu.be/c9384x0uWiI)。
 
-#### 配置参数说明：
-
+#### 配置参数
 * Email：填入需要读取验证码的邮箱地址（例如：`gpm_user@gmail.com`）。
 *   Password：填入连接密码。
 
@@ -26,6 +29,8 @@ Read mail code 是高级操作，可帮助脚本自动通过安全的 IMAP 连�
      * _Code element attribute_：如果 OTP 验证码直接位于两个标签之间，则填入关键词 `text`（例如：`<h1>ABCDEF</h1>` ➔ 填入 `text`）。或者如果 OTP 验证码隐藏在标签的属性中，则填入 _属性名称_（例如：`<h1 code="ABCDEF"></h1>` ➔ 填入 `code`）。
   3. Full（整封邮件内容）：高级选项，允许系统提取整封返回邮件的全部文本/HTML 源代码并赋值给变量。之后，您可以将该变量传入 Regex 或 Execute JS code 操作，自行编写灵活的算法来按需提取（适用于 OTP 结构极其复杂的邮件类型）。
 * Output variable：用于保存验证码字符串（或整封邮件内容）的变量名称，在成功获取后传入下一个输入操作中使用。
+
+> ⚠️ 注意：此操作不会自动等待邮件到达。邮件通常需要几秒到几十秒才能收到，请在 Read mail code 之前放一个 [Delay](../workflow/delay.md) 操作（例如 15–30 秒），确保邮件已到达后再读取。
 
 #### 为 Gmail 开启两步验证（2FA）并获取应用专用密码（App Password）的操作指南
 

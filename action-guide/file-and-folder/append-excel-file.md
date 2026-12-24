@@ -1,6 +1,5 @@
 ---
-description: >-
-  在不覆盖现有内容的情况下，向现有的 Excel 文件末尾追加新数据。
+description: 在 Excel 文件末尾追加一行，不覆盖旧数据。
 ---
 
 # Append excel file
@@ -9,8 +8,7 @@ Append excel file 是一个智能操作，用于自动查找数据表末尾的�
 
 🎥 观看更多操作视频：[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数：
-
+#### 配置参数
 * File Path：需要插入数据的 Excel 文件的绝对路径（例如：`D:\GPM\data.xlsx`）。
 * Sheet index：需要写入数据的工作表（sheet）位置，从 0 开始计算 _(第一个 Sheet 为 `0`)_。
 * Column Name or Index：需要写入数据的列位置。您可以按以下两种方式填写：

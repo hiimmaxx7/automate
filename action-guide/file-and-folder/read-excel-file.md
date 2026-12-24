@@ -1,11 +1,14 @@
+---
+description: 读取 Excel 文件中某个单元格的值。
+---
+
 # Read excel file
 
 Read excel file 是用于根据指定的行和列位置，从 Excel 文件（`.xlsx` 或 `.xls`）中提取特定单元格数据的值，然后将该值保存到输出变量中的操作。
 
 🎥 查看更多操作指南视频：[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数：
-
+#### 配置参数
 * File Path：计算机上需要读取数据的 Excel 文件的绝对路径（例如：`D:\GPM\data.xlsx`）。
 * Sheet index：需要读取的工作表（sheet）在文件中的位置，从 0 开始计数 _（第一个 sheet 是 `0`，第二个 sheet 是 `1`……）_。
 * Column Name or Index：包含所需数据的列的位置。您可以通过两种方式填写：

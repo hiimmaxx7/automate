@@ -1,11 +1,14 @@
+---
+description: 获取浏览器中已安装扩展程序的 ID。
+---
+
 # Get extension id
 
 Get extension id 是一个操作指令，用于命令浏览器提取当前浏览器 Profile 中已安装的扩展程序（Extensions）的唯一标识码（Extension ID）。该 ID 码对于后续指令（例如直接导航到该扩展程序的配置页面或电子钱包页面）非常重要（例如：快速打开 MetaMask、Tonkeeper、OKX Wallet 等钱包）。
 
 🎥 查看更多操作指南视频：[点击这里](https://youtu.be/I4-kZ7repv8)。
 
-#### 配置参数：
-
+#### 配置参数
 * Extension name：浏览器上显示的、您想要获取其 ID 的扩展程序名称。
   * _注意_：系统采用相对搜索机制，您不需要填写完整准确的名称，只需包含特征关键词即可（例如：只需填写 `MetaMask` 或 `OKX`，而不必输入冗长的完整名称）。
 * Output variable：用于保存提取到的 ID 字符串的变量名称（例如：保存到变量 `extId`）。

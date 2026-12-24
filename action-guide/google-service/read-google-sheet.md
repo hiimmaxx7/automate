@@ -1,9 +1,12 @@
+---
+description: 从 Google Sheet 读取数据。
+---
+
 # Read google sheet
 
 Read google sheet 是指令自动化脚本连接到您的 Google Drive 账户，以提取并读取在线 Google Sheets 文件中某个单元格或某个数据区域的内容的操作。
 
-#### 配置参数：
-
+#### 配置参数
 * Credential file：选择 Google 账户身份验证文件（扩展名为 `.json` 的文件）。该文件相当于一把安全密钥，用于与 Google API 系统建立安全连接，验证身份并授权 GPM Automate 能够读取/写入您的 Google Sheet 上的内容。
   * _详细指南_：您可以在这里查看关于如何创建此身份验证文件的视频教程：&#x20;
 * File ID：需要交互的 Google Sheets 文件的唯一标识符，以便系统准确识别需要读取数据的文件。

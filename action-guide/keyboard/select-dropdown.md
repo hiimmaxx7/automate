@@ -1,3 +1,7 @@
+---
+description: 在下拉列表中选择一项。
+---
+
 # Select dropdown
 
 Select dropdown 是一个操作指令，用于命令浏览器自动在下拉菜单列表中选择一个特定的值。
@@ -8,8 +12,7 @@ Select dropdown 是一个操作指令，用于命令浏览器自动在下拉菜�
 >
 > 对于由 `<div>` 或 `<span>` 标签自定义构建的新一代下拉框（如某些现代社交网络的界面），此操作将不起作用。在这种情况下，您需要通过以下方式处理：使用 Mouse click 命令点击下拉框使列表展开 ➔ 再使用第二个 Mouse click 命令，根据该行的 XPath 点击需要选择的值。
 
-#### 配置参数：
-
+#### 配置参数
 * XPath：直接指向网页上 `<select>` 标签的识别代码路径（XPath）（例如：`(//select)[1]`。
 * Select text：根据屏幕上公开显示的文字内容填写（例如：`<option value="VN">Việt Nam</option>` ➔ 填写值为 `Việt Nam`）。
 

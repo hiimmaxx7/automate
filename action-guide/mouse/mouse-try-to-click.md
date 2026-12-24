@@ -1,3 +1,7 @@
+---
+description: 反复点击，直到成功为止。
+---
+
 # Mouse try to click
 
 Mouse try to click 是鼠标指令组中的高级操作，允许脚本对某个目标重复执行多次点击操作，直到满足预期条件才停止。

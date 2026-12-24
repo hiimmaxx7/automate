@@ -1,6 +1,5 @@
 ---
-description: >-
-  Decrease variable 用于从一个变量中减去一个数值（该数值在 Decrease by 中设定）。
+description: 减少数字变量的值。
 ---
 
 # Decrease variable

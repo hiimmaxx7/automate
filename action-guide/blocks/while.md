@@ -1,6 +1,5 @@
 ---
-description: >-
-  While 是一个用于连续重复执行一组操作的语句块，直到满足某个条件（Condition）时才会停止。
+description: 条件成立时一直重复执行一组操作。
 ---
 
 # While

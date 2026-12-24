@@ -1,3 +1,7 @@
+---
+description: 在电脑上新建文件夹。
+---
+
 # Create folder
 
 Create folder 是用于按照指定路径在计算机硬盘上全新创建一个文件夹（folder）的操作。
@@ -9,8 +13,7 @@ Create folder 是用于按照指定路径在计算机硬盘上全新创建一个
 
 🎥 查看更多操作指南视频：[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数：
-
+#### 配置参数
 * Folder Path：您想要创建的文件夹的绝对路径（例如：`D:\GPM_Softwares\Data_Crawler`）。
 
 #### 实际示例：按日期自动创建截图（Screenshot）保存文件夹

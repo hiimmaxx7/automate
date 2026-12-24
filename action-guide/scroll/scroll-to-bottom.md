@@ -1,3 +1,7 @@
+---
+description: 滚动到页面底部。
+---
+
 # Scroll to bottom
 
 Scroll to bottom 是命令浏览器立即将整个屏幕向下滚动到当前网页最底部位置的动作。此动作自动执行，不附带任何配置参数。

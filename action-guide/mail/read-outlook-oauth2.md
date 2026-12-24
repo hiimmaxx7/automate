@@ -1,3 +1,7 @@
+---
+description: 通过 OAuth2 从 Outlook/Hotmail 邮箱获取验证码。
+---
+
 # Read outlook (Oauth2)
 
 Read outlook (OAuth2) 是专门用于从 Microsoft 生态系统账户（Outlook、Hotmail、Live 等）读取验证码（OTP）的高级操作。与传统的 IMAP 方式容易被 Microsoft 扫描封锁或要求身份验证不同，此操作使用 OAuth2 协议（通过 Refresh Token 和 Client ID）。这是一种官方的连接机制，安全性高，极其稳定，并最大限度地减少大批量（mass）运行时账户被检测（checkpoint）的情况。

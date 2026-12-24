@@ -1,3 +1,7 @@
+---
+description: 根据密钥生成 6 位 2FA 验证码，类似 Google Authenticator。
+---
+
 # 2fa code
 
 2fa code 是一个用于根据提供的原始安全密钥,自动生成随时间变化的六位数双重验证码(类似手机上的 Google Authenticator 或 Authy 应用)的操作。
@@ -6,8 +10,7 @@
 
 🎥 查看更多教程视频:[点击这里](https://youtu.be/nlEQsaxawt4)。
 
-#### 配置参数:
-
+#### 配置参数
 * Secret key:原始安全密钥(一串较长的字母和数字组合,通常在您于网站上开启双重验证安全功能时获得)。
 * Output variable:用于存储生成的六位数验证码的变量名称。
 

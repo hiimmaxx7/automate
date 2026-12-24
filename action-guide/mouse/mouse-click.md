@@ -1,5 +1,5 @@
 ---
-description: 点击鼠标到某个 element 上。
+description: 点击页面上的按钮或某个位置。
 ---
 
 # Mouse click

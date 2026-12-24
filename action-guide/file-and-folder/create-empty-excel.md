@@ -1,3 +1,7 @@
+---
+description: 新建一个空的 Excel 文件。
+---
+
 # Create empty excel
 
 Create empty excel 是用于在您计算机上指定的路径中创建一个全新且空白的 Excel 文件（`.xlsx` 格式）的操作。
@@ -6,8 +10,7 @@ Create empty excel 是用于在您计算机上指定的路径中创建一个全�
 
 🎥 观看更多教学视频：[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数：
-
+#### 配置参数
 * File Path：包括文件名和 `.xlsx` 后缀的绝对路径，即您想要创建文件的位置（例如：`D:\GPM\data_crawler.xlsx`）。
 
 #### 实际示例：在采集文章之前初始化数据导出文件

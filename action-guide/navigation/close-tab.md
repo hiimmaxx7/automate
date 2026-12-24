@@ -1,3 +1,7 @@
+---
+description: 关闭当前标签页。
+---
+
 # Close tab
 
 Close tab 是命令浏览器立即关闭当前正在激活(active)的标签页(tab)的操作。此操作没有任何附带的配置参数。

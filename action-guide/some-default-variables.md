@@ -1,5 +1,5 @@
 ---
-description: Automate 中使用的一些默认变量
+description: 无需创建、可直接使用的内置变量。
 ---
 
 # 📦一些默认变量

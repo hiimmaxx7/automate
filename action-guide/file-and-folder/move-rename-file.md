@@ -1,3 +1,7 @@
+---
+description: 移动文件到其他位置或重命名文件。
+---
+
 # Move/rename file
 
 Move / rename file 是一个多功能操作,用于将一个文件从当前位置移动到另一个位置,或者在计算机硬盘上的当前位置直接重命名该文件。
@@ -6,8 +10,7 @@ Move / rename file 是一个多功能操作,用于将一个文件从当前位置
 
 🎥 查看更多教程视频:[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数:
-
+#### 配置参数
 * Source File:需要移动或重命名的源文件的绝对路径(例如:`D:\data\old_name.txt`)。
 * Destination File:目标文件的绝对路径,即移动到的位置,或包含重命名后新文件名的路径(例如:`E:\backup\old_name.txt` 或 `D:\data\new_name.txt`)。
 

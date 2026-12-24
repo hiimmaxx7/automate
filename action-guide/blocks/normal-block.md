@@ -1,5 +1,5 @@
 ---
-description: 顺序指令块 (Normal block)
+description: 把多个操作放在一组，从上到下依次运行。
 ---
 
 # Normal block

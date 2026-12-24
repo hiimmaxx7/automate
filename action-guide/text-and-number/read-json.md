@@ -1,11 +1,14 @@
+---
+description: 从 JSON 数据中取出一个值。
+---
+
 # Read json
 
 Read json 用于根据指定的路径结构从一段 JSON 格式的文本中提取数值。
 
 🎥 观看更多指导视频:[点击这里](https://youtu.be/nlEQsaxawt4)。
 
-#### 配置参数:
-
+#### 配置参数
 * JSON Text: 需要读取的输入 JSON 文本字符串(或包含 JSON 字符串的变量)。
 * Nodes: 指向包含所需数据的 key 的路径(JSON Path)。
 

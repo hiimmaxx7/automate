@@ -1,8 +1,5 @@
 ---
-description: >-
-  当使用像 If、Else if 或 While 这样的导航区块时，你需要设置
-  一个条件表达式，让系统在运行时进行检查。此表达式将返回
-  真（true）或假（false）的结果。
+description: 如何为 If、Else if 和 While 编写条件。
 ---
 
 # 编写条件的指南
@@ -37,6 +34,10 @@ description: >-
   * _示例_：`!"AB" contains "ABCD"` ➡️ `true`
 * `contains "B"`（单独出现在 B 前面时）：检查需要判断的变量或字符串是否为空字符串。
   * _结果_：如果为空则返回 `true`，如果包含数据则返回 `false`。
+
+> 💡 `contains` 区分大小写：`"Hello" contains "hello"` 的结果是 `false`。
+>
+> ⚠️ 在同一行中把 `!contains` 与 `&&` 或 `||` 组合使用时，脚本可能报错 `Unexpected token '!'`。此时请改用 `contains`（不带 `!`），并拆成嵌套的 If / Else。
 
 #### 4. 检查界面元素（Element）的函数
 

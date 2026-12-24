@@ -1,11 +1,14 @@
+---
+description: 向 Excel 文件的某个单元格写入值。
+---
+
 # Write excel file
 
 Write excel file 是用于根据指定的行和列位置，将特定值写入或更新到 Excel 文件（`.xlsx` 或 `.xls`）中某个确定数据单元格的操作。
 
 🎥 观看更多教程视频：[点击这里](https://youtu.be/EH7olDLAb9c)。
 
-#### 配置参数：
-
+#### 配置参数
 * File Path：需要写入数据的 Excel 文件的绝对路径（例如：`D:\GPM\data.xlsx`）。
 * Sheet index：需要写入数据的工作表（sheet）位置，从 0 开始计数 _（第一个 sheet 为 `0`，第二个 sheet 为 `1`……）_。
 * Column Name or Index：需要写入数据的列位置。您可以按两种方式填写：

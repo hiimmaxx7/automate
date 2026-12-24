@@ -1,3 +1,7 @@
+---
+description: 滚动到能看到目标元素为止。
+---
+
 # Scroll to element
 
 此操作指示浏览器智能地自动计算并滚动页面,直到您选择的元素(element)出现在屏幕的可视范围内。
@@ -6,8 +10,7 @@
 
 🎥 查看更多教程视频:[点击这里](https://youtu.be/cCTEtuMtz-s)。
 
-#### 配置参数:
-
+#### 配置参数
 * XPath:您想要带入可视范围内的目标元素的标识路径(XPath)(例如:`//button[@id="btn-load-more"]` 或 `//div[@class="footer-section"]`)。
 
 #### 实际示例:在点击之前将隐藏的按钮带入屏幕

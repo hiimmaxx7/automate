@@ -1,0 +1,19 @@
+redirects:
+  action-guide/phone: action-guide/phone-device/README.md
+  action-guide/phone-action/key-press: action-guide/phone-action/press-key.md
+  action-guide/phone-action/text-type: action-guide/phone-action/type-text.md
+  action-guide/phone-app/app-installed: action-guide/phone-app/is-app-installed.md
+  action-guide/phone-app/clean-application-data: action-guide/phone-app/clean-app-data.md
+  action-guide/phone-app/start-application: action-guide/phone-app/start-app.md
+  action-guide/phone-app/stop-application: action-guide/phone-app/stop-app.md
+  action-guide/phone-case: action-guide/phone-shell/README.md
+  action-guide/phone-case/execute-adb: action-guide/phone-shell/execute-adb.md
+  action-guide/phone-case/execute-command: action-guide/phone-shell/execute-cmd.md
+  action-guide/phone-navigation/home-button: action-guide/phone-navigation/press-home.md
+  action-guide/phone-navigation/menu: action-guide/phone-navigation/press-menu.md
+  action-guide/phone/check-network: action-guide/phone-device/check-network.md
+  action-guide/phone/lock-device: action-guide/phone-device/lock-device.md
+  action-guide/phone/reconnect: action-guide/phone-device/reconnect.md
+  action-guide/phone/toggle-service: action-guide/phone-device/toggle-service.md
+  action-guide/phone/unlock-device: action-guide/phone-device/unlock-device.md
+  action-guide/workflow/throw-is-already-an-english-word: action-guide/workflow/throw.md

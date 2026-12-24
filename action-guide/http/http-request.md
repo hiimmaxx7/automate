@@ -1,11 +1,14 @@
+---
+description: Send a request to an API or another website and get the result back.
+---
+
 # HTTP Request
 
 ### Action to send network requests (HTTP Request)
 
 HTTP Request is an advanced action used to send network requests directly from the script to a server, third-party API, or websites without needing to open a browser interface for manual interaction. This action helps optimize data processing speed by several times.
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * URL: The address path of the resource or API on the server that needs to be interacted with (For example: `[https://api.telegram.org/bot.../sendMessage](https://api.telegram.org/bot.../sendMessage)`).
 * Method: The communication method to define the action performed:
   * `GET`: Retrieve (read) data from the server.

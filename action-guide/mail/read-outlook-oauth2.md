@@ -1,3 +1,7 @@
+---
+description: Get a verification code from Outlook/Hotmail using OAuth2.
+---
+
 # Read outlook (Oauth2)
 
 Read outlook (OAuth2) is an advanced action specifically designed to read the authentication code (OTP) from accounts within the Microsoft ecosystem (Outlook, Hotmail, Live...). Unlike the traditional IMAP method that is easily blocked or requires identity verification by Microsoft, this action uses the OAuth2 protocol (via Refresh Token and Client ID). This is an official connection mechanism, highly secure, extremely stable, and minimizes the risk of account checkpointing when running in large quantities (mass).

@@ -1,5 +1,5 @@
 ---
-description: Type content on the website.
+description: Type text or press keys on the website.
 ---
 
 # Key press
@@ -17,8 +17,7 @@ The action provides 3 flexible keyboard interaction mechanisms:
    * _Supported system keys_: Alt, ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Backspace, Cancel, Clear, Command, Control, Decimal, Delete, Divide, Down, End, Enter, Equal, Escape, F1 to F12, Help, Home, Insert, Left, LeftAlt, LeftControl, LeftShift, Meta, Multiply, Null, NumberPad0 to NumberPad9, PageDown, PageUp, Pause, Return, Right, Semicolon, Separator, Shift, Space, Subtract, Tab, Up, ZenkakuHankaku.
 3. Text: Type or paste a piece of text (string of characters) into the input field.
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * KEY: The interactive content input field.
   * If you choose the Text type: Enter the text you want to type.
   * If you choose the Single key or Combo key type: Enter the exact names of the keys from the supported list. For key combinations, the keys must be written together and connected by the `+` sign (e.g., `Control+A` to select all, `Control+Shift+Delete` to clear history).

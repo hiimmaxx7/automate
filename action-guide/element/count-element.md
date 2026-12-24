@@ -1,3 +1,7 @@
+---
+description: Count how many matching elements are on the page.
+---
+
 # Count element
 
 This action helps the tool scan the webpage to see how many items match the "name" (XPath) you provided, then store that total number in a variable.
@@ -6,8 +10,7 @@ This action helps the tool scan the webpage to see how many items match the "nam
 
 🎥 See more tutorial video: [Here](https://youtu.be/AwlJt1TG80U).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * XPath: The identifier path (XPath) of the set of elements you want to count on the webpage interface.
 * Output variable: The name of the variable to store the counted result (Returns an integer: `0`, `1`, `2`, `3`,...).
 

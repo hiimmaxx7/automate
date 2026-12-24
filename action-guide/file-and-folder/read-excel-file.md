@@ -1,11 +1,14 @@
+---
+description: Read the value of a cell in an Excel file.
+---
+
 # Read excel file
 
 Read excel file is an action used to extract the value of a specific data cell in an Excel file (`.xlsx` or `.xls`) based on the specified row and column position, and then save that value into an output variable.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path to the Excel file to read data from on the computer (For example: `D:\GPM\data.xlsx`).
 * Sheet index: The position of the sheet to read in the Excel file, starting from 0 _(The first sheet is `0`, the second sheet is `1`...)_.
 * Column Name or Index: The position of the column containing the data to retrieve. You can fill it in two ways:

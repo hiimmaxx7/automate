@@ -1,3 +1,7 @@
+---
+description: Ask DeepSeek inside your script, cheaper than ChatGPT.
+---
+
 # DeepSeek
 
 DeepSeek is a built-in action that allows your GPM Automate scripts to connect directly to the DeepSeek API system. With its outstanding advantages of ultra-low cost and logical thinking, programming, and extremely powerful language capabilities, this action is a perfect alternative or complement alongside Chat GPT for automating content creation tasks, data analysis, or intelligent text processing.

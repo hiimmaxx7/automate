@@ -1,7 +1,5 @@
 ---
-description: >-
-  Decrease variable is used to subtract a numerical value (defined in the Decrease
-  by section) from a variable.
+description: Subtract from the value of a number variable.
 ---
 
 # Decrease variable

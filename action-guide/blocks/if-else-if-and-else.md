@@ -1,3 +1,7 @@
+---
+description: If something is true do this, otherwise do something else.
+---
+
 # If, Else if and Else
 
 This is a group of command blocks used to branch the script based on actual conditions at runtime. Instead of running straight from top to bottom, the system will check whether the conditions you set are True or False to decide the next direction for the script. In other words, this group of command blocks acts as the decision-making brain, helping the script automatically handle flexible situations that arise in the browser.

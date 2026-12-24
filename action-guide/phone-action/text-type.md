@@ -8,8 +8,7 @@ Type text is the action of entering (typing) a text string into an input field i
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/WhRCpYVeagA).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * XPath: The XPath of the input field to type into, for example `//node[@resource-id="com.android.chrome:id/url_bar"]`. See how to get XPath in [XPath & coordinates identification guide](./xpath-and-coordinates-guide.md).
 * Text: The content of the text to be typed, for example `tinhte.vn`.
 * Min delay (ms): The minimum delay between characters (milliseconds), for example `50`.

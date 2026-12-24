@@ -1,3 +1,7 @@
+---
+description: Reload the page, like pressing F5.
+---
+
 # Reload
 
 Reload is the action that instructs the browser to refresh and reload all content of the current webpage, similar to pressing the circular arrow button (F5) on the browser. This action operates automatically and does not have any accompanying configuration parameters.

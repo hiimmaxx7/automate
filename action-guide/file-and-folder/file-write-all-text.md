@@ -1,3 +1,7 @@
+---
+description: Write content to a txt file (replaces the old content).
+---
+
 # File write all text
 
 File write all text is an action used to write a string of text to a `.txt` file on the computer.
@@ -9,8 +13,7 @@ This action has a special operating mechanism (overwrite and auto-create):
 * If the file does not exist: The system will automatically create a new `.txt` file at the specified path and write the content into it.
 * If the file already exists: The system will completely clear all existing content in the file and overwrite it with the new content.
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path to the `.txt` file where you want to write data (e.g., `D:\GPM\status.txt`).
 * Text: The raw text content (or a variable containing text) that you want to write to the file.
 

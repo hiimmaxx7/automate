@@ -1,11 +1,14 @@
+---
+description: Take a screenshot of the current web page.
+---
+
 # Screenshot
 
 Screenshot is an action that commands the browser to automatically capture the interface of the current webpage. This action is very useful for storing evidence of completed tasks, capturing QR Codes, or saving error interfaces when a script encounters issues for easier debugging.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/c3gYFS7IIr4).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Output path: The absolute path to the folder on your computer where you want to store the image after capturing (e.g., `D:\GPM_Automate\Screenshots`).
 * File name: The name of the image file you want to set (e.g., `success_evidence.png`). You can pass dynamic variables such as account numbers or timestamps here to avoid overwriting previous files.
 * Full page: Check this option if you want the system to capture the entire webpage from top to bottom. If unchecked, the system will only capture the current viewport (the area currently visible).

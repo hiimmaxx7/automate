@@ -1,3 +1,7 @@
+---
+description: Keep clicking until it works.
+---
+
 # Mouse try to click
 
 Mouse try to click is an advanced action of the mouse command group, allowing the script to perform repeated clicks on a target until a desired condition is met before stopping.

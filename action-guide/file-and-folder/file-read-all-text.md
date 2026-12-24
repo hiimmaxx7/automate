@@ -1,11 +1,14 @@
+---
+description: Read the whole content of a txt file into a variable.
+---
+
 # File read all text
 
 File read all text is an action used to read the entire content of a `.txt` formatted text file at once. All the data inside the file will be returned as a single string and stored in an output variable.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path to the `.txt` file to be read (For example: `D:\data\content.txt`).
 * Output variable: The name of the variable that stores the structure of the read string.
 

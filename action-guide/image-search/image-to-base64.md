@@ -1,3 +1,7 @@
+---
+description: Turn an image file into a text string to send via API.
+---
+
 # Image to Base64
 
 This action helps you encode an image file on your computer into a long text string (Base64 string).
@@ -6,8 +10,7 @@ This action helps you encode an image file on your computer into a long text str
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/xWu0g35YTGo).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Image Path: The absolute path to the image file on your computer that needs to be converted (e.g., `D:\GPM_Data\captcha.png`).
 * Output variable: The name of the variable that will store the Base64 string after successful encoding.
 

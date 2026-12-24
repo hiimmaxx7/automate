@@ -1,3 +1,7 @@
+---
+description: Scroll to the top of the page.
+---
+
 # Scroll to top
 
 Scroll to top is an action that commands the browser to immediately scroll the entire screen back to the original starting position of the webpage. This action operates completely automatically and does not have any accompanying configuration parameters.

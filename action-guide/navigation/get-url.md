@@ -1,11 +1,14 @@
+---
+description: Get the address (URL) of the current page.
+---
+
 # Get URL
 
 Get URL is an action used to extract the entire address (URL) of the currently opened webpage in the browser and save it into a variable.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/a9qNt96X1SM).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Output variable: The name of the variable you assign to store the webpage address string after successful extraction.
 
 #### Practical example: Check the redirect status after successful login

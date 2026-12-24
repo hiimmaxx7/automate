@@ -1,5 +1,5 @@
 ---
-description: Normal block
+description: Group several actions together and run them from top to bottom.
 ---
 
 # Normal block

@@ -1,3 +1,7 @@
+---
+description: Create a random string of letters and numbers.
+---
+
 # Random text
 
 Random text is an action used to automatically generate a random string of characters (including letters and numbers) with an optional length, and then save it to an output variable (Output variable).
@@ -6,8 +10,7 @@ This action is often used to create new passwords when registering accounts, gen
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/nlEQsaxawt4).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Text Length: The length (number of characters) of the random text string you want to generate.
 
 #### Practical example: Generate a random password for automatic account registration

@@ -1,5 +1,5 @@
 ---
-description: Pause for a period of time.
+description: Wait a moment before running the next action.
 ---
 
 # Delay
@@ -8,8 +8,7 @@ Delay is an action used to pause the script for a period of time before executin
 
 This action supports a random delay mechanism to accurately simulate user-like behavior, minimizing the frequency of detection by the system/platform for automated behavior (Anti-bot).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Min (ms): Minimum pause time.
 * Max (ms): Maximum pause time.
 

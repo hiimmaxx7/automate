@@ -8,8 +8,7 @@ Scroll is the action of scrolling the screen of a mobile device. It supports two
 
 🎥 See more tutorial videos: [Here](https://youtu.be/WhRCpYVeagA).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Scroll type: Type of scroll:
   * `By direction`: scroll in a fixed direction.
   * `By points`: swipe from the start point to the end point according to coordinates.

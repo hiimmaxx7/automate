@@ -8,8 +8,7 @@ Is app installed is an action to check whether an application (by package name) 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/Y3fCTzU9M4U).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Package name: The package name of the application to check, for example, Facebook is `com.facebook.katana`.
 * Output Variable Name: The name of the variable to store the returned result as true/false (`true` if the application is installed, `false` if not). Use this variable in the If block to decide the next step.
 

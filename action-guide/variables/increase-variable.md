@@ -1,6 +1,5 @@
 ---
-description: >-
-  Increase variable is used to add a numeric value (defined in the Increase by section) to a variable.
+description: Add to the value of a number variable.
 ---
 
 # Increase variable

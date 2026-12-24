@@ -8,8 +8,7 @@ Check network is an action to check whether the device is connected to the Inter
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/CY9salGJqBw).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Output Variable Name: The name of the variable that stores the connection check result (connected / not connected). Use this variable in the If block to handle accordingly.
 
 <figure><img src="../../.gitbook/assets/pd-04.png" alt=""><figcaption></figcaption></figure>

@@ -1,3 +1,7 @@
+---
+description: Find an image on the screen and get its coordinates to click.
+---
+
 # Image search
 
 This is an advanced action that scans the entire screen, finds the location of the target image, and returns the exact coordinates (X, Y) of its center.

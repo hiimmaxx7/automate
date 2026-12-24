@@ -1,3 +1,7 @@
+---
+description: Get a random line from a txt file.
+---
+
 # File read random line
 
 File read random line is an action used to open an existing `.txt` text file, randomly select any line from that file, and then save the content of the selected line into an output variable.
@@ -6,8 +10,7 @@ This action is extremely useful when you manage social media accounts (Facebook,
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path to the `.txt` file containing the available data list on your computer.
 * Output variable: The name of the variable that stores the content of the randomly selected line.
 

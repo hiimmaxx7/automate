@@ -1,11 +1,14 @@
+---
+description: Get a value from JSON data.
+---
+
 # Read json
 
 Read json is used to extract values from a JSON formatted text based on the specified path structure.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/nlEQsaxawt4).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * JSON Text: The input JSON text string to read (or a variable containing the JSON string).
 * Nodes: The path (JSON Path) leading to the key containing the data to be retrieved.
 

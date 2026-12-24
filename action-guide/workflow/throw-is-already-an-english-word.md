@@ -1,3 +1,7 @@
+---
+description: Raise your own error and stop the script.
+---
+
 # Throw
 
 Throw is an action used to actively throw an error message (Exception) that you define and immediately stop the current script flow.

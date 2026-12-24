@@ -1,3 +1,7 @@
+---
+description: Generate a 6-digit 2FA code from a secret key, like Google Authenticator.
+---
+
 # 2FA code
 
 2FA code is an action used to automatically generate a time-based 6-digit two-factor authentication code (similar to Google Authenticator or Authy on your phone) from a provided secret key.
@@ -6,8 +10,7 @@ This action is extremely important in MMO scenarios, helping to automatically by
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/nlEQsaxawt4).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Secret key: The original secret key (A long alphanumeric string, usually provided when you enable two-factor authentication on websites).
 * Output variable: The name of the variable that stores the generated 6-digit authentication code.
 

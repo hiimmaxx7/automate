@@ -1,3 +1,7 @@
+---
+description: Move a folder to another location or rename it.
+---
+
 # Move / rename folder
 
 Move / rename folder is a versatile action used to move an entire folder (including all files and subfolders inside) to a new location, or to rename that folder right at its current location on the hard drive.
@@ -6,8 +10,7 @@ Similar to operations with files, this action will completely cut the folder to 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Source Folder: The absolute path of the source folder that needs to be moved or renamed (e.g., `D:\GPM_Data\old_name`).
 * Destination Folder: The absolute path of the destination folder to move to, or the path containing the new folder name after renaming (e.g., `E:\Backup_Data\old_name` or `D:\GPM_Data\new_name`).
 

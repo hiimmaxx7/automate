@@ -1,3 +1,7 @@
+---
+description: Scroll to the bottom of the page.
+---
+
 # Scroll to bottom
 
 Scroll to bottom is an action that commands the browser to immediately scroll the entire screen straight down to the bottom position of the current webpage. This action works automatically and does not have any accompanying configuration parameters.

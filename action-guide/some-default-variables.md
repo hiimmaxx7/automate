@@ -1,5 +1,5 @@
 ---
-description: Some default variables used in Automate
+description: Built-in variables you can use right away without creating them.
 ---
 
 # 📦Some default variables

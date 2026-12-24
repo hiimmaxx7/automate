@@ -1,3 +1,7 @@
+---
+description: Put some text into the clipboard so you can paste it elsewhere.
+---
+
 # Set clipboard text
 
 Set clipboard text is an action used to assign (write) a string of text or the value of a variable to the operating system's clipboard. This action is equivalent to highlighting text and pressing the Copy shortcut (`Ctrl + C`) on the computer.
@@ -6,8 +10,7 @@ This action is often used as a buffer before you use the paste command, helping 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/OLHoUtANkXw).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Text: The raw text content (or variable containing data) that you want to load into the clipboard.
 
 > ⚠️ Extremely important note regarding Multi-threading: Similar to the action of getting text, Set clipboard text is not suitable for multi-threaded execution. Since the Windows operating system uses a single shared clipboard for the entire system, having multiple profiles write data to the clipboard simultaneously will cause contention, with the later thread overwriting the data of the earlier thread and leading to incorrect results. It is advisable to use this action for single-threaded scenarios.

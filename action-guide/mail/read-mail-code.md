@@ -1,11 +1,14 @@
+---
+description: Open the mailbox and get a verification code (OTP) or link.
+---
+
 # Read mail code
 
 Read mail code is an advanced action that allows the script to automatically log into the email inbox (Gmail, Outlook, Hotmail, Yahoo...) through the secure IMAP connection protocol. The system will automatically scan for the latest emails, search for emails from a specified sender, and extract the verification code (OTP/Code) to fill in on the website without you having to open the email tab for manual operation.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/c9384x0uWiI).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Email: Enter the email address to read the verification code (For example: `gpm_user@gmail.com`).
 *   Password: Enter the connection password.
 
@@ -26,6 +29,8 @@ Read mail code is an advanced action that allows the script to automatically log
      * _Code element attribute_: Enter the keyword `text` if the OTP code is directly between two tags (For example: `<h1>ABCDEF</h1>` ➔ Enter `text`). Or enter the _Attribute name_ if the OTP code is hidden in the attribute of the tag (For example: `<h1 code="ABCDEF"></h1>` ➔ Enter `code`).
   3. Full: An advanced option that allows the system to extract the entire source code of the text/HTML of the entire returned email into a variable. From there, you can pass this variable through the Regex or Execute JS code actions to write a flexible extraction algorithm as desired (Suitable for emails with super complex OTP structures).
 * Output variable: The variable name that stores the verification code string (or the entire content of the email) after successful retrieval to pass into the next input action.
+
+> ⚠️ Note: This action does not wait for the email to arrive. Emails often take a few seconds to a few dozen seconds, so put a [Delay](../workflow/delay.md) action before Read mail code (for example 15–30 seconds) to make sure the email has arrived before reading.
 
 #### Instructions on how to Enable Two-Step Verification (2FA) and Obtain App Password for Gmail
 

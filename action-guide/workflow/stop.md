@@ -1,3 +1,7 @@
+---
+description: Stop the script right here.
+---
+
 # Stop
 
 Stop is an action used to immediately halt the currently running script at that position.

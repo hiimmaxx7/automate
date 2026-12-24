@@ -1,11 +1,14 @@
+---
+description: Add, subtract, multiply and divide.
+---
+
 # Math execute
 
 Math execute is an action used to perform basic mathematical operations (such as addition `+`, subtraction `-`, multiplication `*`, division `/`) or complex arithmetic expressions from available variables, and then store the result in an output variable.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/nlEQsaxawt4).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Expression: The content of the mathematical operation to be performed. You can combine specific numbers and available variables (For example: `(5 + 3) * 2` or `$price * $quantity`).
 * Output variable: The name of the variable to store the result after the calculation is complete.
 

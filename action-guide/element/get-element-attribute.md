@@ -1,3 +1,7 @@
+---
+description: Get hidden info from an element, such as a link or image src.
+---
+
 # Get element attribute
 
 This action helps you "extract" hidden information within an element on the webpage and store it in a variable for later use.
@@ -7,8 +11,7 @@ This action helps you "extract" hidden information within an element on the webp
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/AwlJt1TG80U).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Element XPath: The XPath identifier path of the element containing the attribute to be retrieved on the webpage interface.
 * Attribute name: The name of the attribute from which you want to extract data.
   * _Example structure_: `<tag attribute_name="attribute_value">Text</tag>` ➔ You just need to fill in `attribute_name` in this field to get `attribute_value`.

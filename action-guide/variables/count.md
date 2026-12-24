@@ -1,3 +1,7 @@
+---
+description: Count the items in a list.
+---
+
 # Count
 
 Count is an action used to count the number of elements in a one-dimensional array (or a data list) and return a numeric value. This action is very useful when you need to check the size of data before processing or set limits for loops.

@@ -10,8 +10,7 @@ This action is extremely flexible when you need to coordinate data processing be
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/OLHoUtANkXw).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Output variable: The name of the variable that stores the string of text retrieved from the clipboard.
 
 > ⚠️ A very important note regarding Multi-threading: This action is not suitable for multi-threaded execution. The Windows operating system has only one clipboard shared across the entire computer. If you open multiple profiles running at the same time, the threads will compete and overwrite each other's data, leading to one thread mistakenly retrieving data from another. Therefore, this action should only be used in single-threaded mode (1 profile at a time).

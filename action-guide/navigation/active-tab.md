@@ -1,3 +1,7 @@
+---
+description: Switch to another open tab.
+---
+
 # Active tab
 
 This action helps the tool switch to another tab that is open in the browser.
@@ -16,8 +20,7 @@ After switching, all subsequent actions (click, input, scrape data) of the tool 
   * By Index: Switch the tab based on its position index (from left to right, starting from 0).
   * By Prefix URL: Switch the tab based on the beginning of the URL. The system will scan through the open tabs, and any tab with a URL starting with the string you enter will be activated.
 
-#### 💡 User Advice
-
+#### 💡 Tips
 When using the tab switching feature, you should prioritize selecting the **By Prefix URL** method.
 
 The reason is that the order of tabs (Index) can change unpredictably due to the return mechanism from the Remote Port, leading to the use of index numbers being inaccurate and disrupting the script. Using Prefix URL will ensure the tool always finds the necessary tab regardless of its position in the browser.

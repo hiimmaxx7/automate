@@ -1,3 +1,7 @@
+---
+description: Go inside an iframe (embedded frame) to work with it.
+---
+
 # Switch to frame
 
 In the structure of web design, an Iframe (Inline Frame) is understood as an independent browser window embedded within another webpage.

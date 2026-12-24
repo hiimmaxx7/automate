@@ -1,3 +1,7 @@
+---
+description: Release the left mouse button that is being held.
+---
+
 # Mouse release
 
 Mouse release is the action of commanding the mouse, which is in a pressed state, to immediately release (let go of) the left mouse button. This action does not have complex configuration parameters and is always a mandatory final step for a sequence of drag-and-drop data operations.

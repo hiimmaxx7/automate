@@ -1,11 +1,14 @@
+---
+description: Upload a file from your computer to the website.
+---
+
 # File upload
 
 File upload is the action that instructs the browser to automatically push one or more files (images, videos, Excel documents, txt...) from your computer to the server of the target website.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/cCTEtuMtz-s).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 *   XPath: The identifier path (XPath) that leads directly to the file upload frame of the website.
 
     > ⚠️ Important note: When automating with code, do not click directly on buttons labeled "Choose Image" or "Upload Image" (as it will open the file selection window of the Windows/macOS operating system, freezing the script). Instead, you must find the correct hidden tag structured as: `//input[@type='file']` on the website to fill in the XPath in this field.

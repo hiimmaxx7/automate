@@ -8,8 +8,7 @@ Stop app is the action to force stop an application that is running, closing all
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/Y3fCTzU9M4U).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Package name: The package name of the application to be stopped, for example `com.facebook.katana`.
 
 <figure><img src="../../.gitbook/assets/pa-05.png" alt=""><figcaption></figcaption></figure>

@@ -8,8 +8,7 @@ Screenshot is the action of capturing the screen of a mobile device and saving t
 
 🎥 For more instructional videos: [Here](https://youtu.be/WhRCpYVeagA).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Output path: The folder on the computer to save the image, for example `D:\img`.
 * File name: The name of the image file, for example `screenshot_1.jpg`.
 * Crop area (x,y,w,h): (optional) The cropping area of the image according to `x,y,w,h` — the coordinates of the top-left corner (x,y) along with the width (w) and height (h). Leave blank if you want to capture the entire screen.

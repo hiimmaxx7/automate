@@ -1,3 +1,7 @@
+---
+description: Run another script inside this script.
+---
+
 # Call workflow
 
 Call Workflow is an action that allows the running script (parent Workflow) to call and execute another pre-created script (child Workflow) in the system. This is a powerful tool for breaking down complex processes into independently managed modules, optimizing the reuse of automation logic.
@@ -6,8 +10,7 @@ Call Workflow is an action that allows the running script (parent Workflow) to c
 
 > ⚠️ Note that the Test action feature will not work with Call workflow.
 
-#### Configuration parameters:
-
+#### Configuration parameters
 • Reference file: Select from your list of child workflows.
 
 #### Mechanism of operation:

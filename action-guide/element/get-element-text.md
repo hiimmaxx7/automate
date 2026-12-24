@@ -1,3 +1,7 @@
+---
+description: Get the text shown on an element of the page.
+---
+
 # Get element text
 
 This action helps the tool "read" and retrieve all the displayed text on an element (such as article content, title, price, or account name) and then store it in a variable for your use.
@@ -6,8 +10,7 @@ This action helps the tool "read" and retrieve all the displayed text on an elem
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/AwlJt1TG80U).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * XPath: The XPath identifier path of the element containing the text to be retrieved on the webpage interface.
 * Output variable: The variable name to store the text content after successful extraction.
 

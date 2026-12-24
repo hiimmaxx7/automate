@@ -1,3 +1,7 @@
+---
+description: Scroll the page randomly, like a real person.
+---
+
 # Random scroll
 
 Random scroll is the action that instructs the browser to scroll the screen up or down by a completely random distance and speed. This action does not have any accompanying configuration parameters.

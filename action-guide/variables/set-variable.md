@@ -1,3 +1,7 @@
+---
+description: Create a variable or change its value.
+---
+
 # Set variable
 
 This is the action used to create or change the value of a variable (data container) in the script. Additionally, this action allows you to create input fields right on the main interface, enabling users to fill in information before starting to run the tool.

@@ -1,3 +1,7 @@
+---
+description: Automatically click Cancel on a website pop-up message.
+---
+
 # Cancel alert
 
 The Cancel Alert action automatically clicks Cancel or Close on native system dialog boxes (Alert Dialog). This command does not require any configuration parameters.

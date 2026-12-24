@@ -1,11 +1,14 @@
+---
+description: Copy a file to another location.
+---
+
 # Copy file
 
 Copy file is an action used to copy a file from one location to another on the computer's hard drive. This action will create an entirely new copy at the destination while keeping the original file intact at its initial location.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Source File: The absolute path of the source file to be copied (e.g., `D:\data\template.xlsx`).
 * Destination File: The absolute path of the destination file where it will be copied to (e.g., `D:\backup\report_2026.xlsx`).
 

@@ -1,5 +1,5 @@
 ---
-description: Write data to Google Sheets
+description: Write data to a Google Sheet.
 ---
 
 # Write google sheet
@@ -8,8 +8,7 @@ Write google sheet is an action that instructs the automation script to connect 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/kiBj-3YuRPI).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Credential file: Select the Google account authentication file (the `.json` file). This is a security certificate that authorizes GPM Automate to connect, authenticate, and execute the command to write content to your Google Sheet.
   * _Instructions to create the file_: Watch the tutorial video here:&#x20;
 * File ID: The unique identifier of the Google Sheets file to interact with (taken from the string located between `/d/` and `/edit` in the file's URL).

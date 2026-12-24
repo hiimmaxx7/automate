@@ -1,13 +1,12 @@
 ---
-description: Download a file to your computer via the HTTP protocol.
+description: Download a file from a link to your computer.
 ---
 
 # HTTP Download
 
 HTTP Download is an advanced action used to directly download a file (such as an image, video, document, zip file, etc.) from an online link (URL) to store on your computer without needing to open a browser to manually click the Download button.
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * URL: The online link that leads directly to the file you want to download (e.g., `https://example.com/images/avatar.jpg`).
 * Save Path: The absolute path on your computer where you want to save the file after downloading, including the file name and format extension (e.g., `D:\GPM_Data\downloads\avatar.jpg`).
 * Headers: Additional information sent with the request to authenticate access or simulate a browser if the server requires it (e.g., `User-Agent: Mozilla/5.0...` or `Authorization: Bearer $token`). If downloading a public file, you can leave this field blank.

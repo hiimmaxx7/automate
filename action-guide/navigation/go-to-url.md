@@ -1,3 +1,7 @@
+---
+description: Open a website by its link.
+---
+
 # Go to URL
 
 This action instructs the browser to go directly to a website at the path (URL) you specified.
@@ -6,8 +10,7 @@ This action instructs the browser to go directly to a website at the path (URL) 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/a9qNt96X1SM).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 *   URL: The exact address of the website you want to open.
 
     > ⚠️ Mandatory note: The path filled in this field must include the full network protocol as `https://` or `http://` at the beginning (For example: `https://24h.com.vn`). If you only enter the short form `24h.com.vn`, the system will not recognize the routing structure and will report an action error.

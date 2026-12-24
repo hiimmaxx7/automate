@@ -1,3 +1,7 @@
+---
+description: Pick an option from a dropdown list.
+---
+
 # Select dropdown
 
 Select dropdown is an action that instructs the browser to automatically select a specific value from a dropdown menu.
@@ -8,8 +12,7 @@ Select dropdown is an action that instructs the browser to automatically select 
 >
 > For newer generation dropdowns built from `<div>` or `<span>` elements (like the interfaces of some modern social networks), this action will not work. In that case, you need to handle it by: Using the Mouse click command to click on the dropdown to expand the list ➔ Then use a second Mouse click command to select the desired value based on the XPath of that row.
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * XPath: The identifier path (XPath) that directly points to the `<select>` element on the webpage (Example: `(//select)[1]`).
 * Select text: Fill in based on the publicly displayed text on the screen (Example: `<option value="VN">Việt Nam</option>` ➔ Fill in the value as `Việt Nam`).
 

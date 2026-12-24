@@ -1,6 +1,5 @@
 ---
-description: >-
-  While is a command block used to repeatedly execute a group of actions continuously until a condition is met.
+description: Repeat a group of actions while the condition is still true.
 ---
 
 # While

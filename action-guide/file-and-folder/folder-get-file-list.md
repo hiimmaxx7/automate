@@ -1,3 +1,7 @@
+---
+description: Get the list of files in a folder.
+---
+
 # Folder get file list
 
 Folder get file list is an action used to scan a folder on the computer and collect all the paths of the files inside that folder, then store them all in an array in the output variable.

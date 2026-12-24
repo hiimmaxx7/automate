@@ -1,3 +1,7 @@
+---
+description: Close the current tab.
+---
+
 # Close tab
 
 Close tab is the action that instructs the browser to immediately close the currently active tab. This action does not have any accompanying configuration parameters.

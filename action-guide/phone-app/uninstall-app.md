@@ -8,8 +8,7 @@ Uninstall app is the action of completely removing an application from the mobil
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/Y3fCTzU9M4U).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Package name: The package name of the application to uninstall, for example `com.facebook.katana`.
 
 <figure><img src="../../.gitbook/assets/pa-03.png" alt=""><figcaption></figcaption></figure>

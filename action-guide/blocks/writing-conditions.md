@@ -1,8 +1,5 @@
 ---
-description: >-
-  When using control blocks like If, Else if, or While, you need to set up
-  a condition expression for the system to check at runtime. This expression will return
-  a result of True (true) or False (false).
+description: How to write conditions for If, Else if and While.
 ---
 
 # Guide to Writing Conditions
@@ -37,6 +34,10 @@ description: >-
   * _Example_: `!"AB" contains "ABCD"` ➡️ `true`
 * `contains "B"` (When standing alone before B): Checks if the variable or string being examined is an empty string.
   * _Result_: Returns `true` if empty, and `false` if it contains data.
+
+> 💡 `contains` is case-sensitive: `"Hello" contains "hello"` gives `false`.
+>
+> ⚠️ When you combine `!contains` with `&&` or `||` on the same line, the script may throw the error `Unexpected token '!'`. In that case use `contains` (without `!`) and split it into nested If / Else blocks.
 
 #### 4. Function to Check Element on the Interface (Element)
 

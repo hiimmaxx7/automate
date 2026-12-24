@@ -1,11 +1,14 @@
+---
+description: Get the ID of an extension installed in the browser.
+---
+
 # Get extension id
 
 Get extension id is an action that commands the browser to extract the unique identifier (Extension ID) of the extensions installed within the current browser Profile. This ID is extremely important for you to use in subsequent commands such as navigating directly to the configuration page or wallet of that extension (for example: quickly opening MetaMask, Tonkeeper, OKX Wallet...).
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/I4-kZ7repv8).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Extension name: The name of the extension displayed in the browser from which you want to get the ID.
   * _Note_: The system applies a relative search mechanism, you do not need to enter the entire name accurately but just include a distinctive phrase (For example: just enter `MetaMask` or `OKX` instead of typing the full lengthy name).
 * Output variable: The variable name to store the ID string after extraction (For example: store in variable `extId`).

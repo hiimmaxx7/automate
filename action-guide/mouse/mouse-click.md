@@ -1,5 +1,5 @@
 ---
-description: Click the mouse on an element.
+description: Click a button or a position on the page.
 ---
 
 # Mouse click

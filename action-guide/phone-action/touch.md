@@ -8,8 +8,7 @@ Touch is the action of tapping on the screen of a mobile device. The touch point
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/WhRCpYVeagA).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Touch type: How to determine the touch point:
   * `Touch by Xpath`: tap on the element by XPath.
   * `Touch by coordinates`: tap on a point by coordinates.

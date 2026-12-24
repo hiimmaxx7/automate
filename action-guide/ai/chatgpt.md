@@ -1,3 +1,7 @@
+---
+description: Ask ChatGPT inside your script and save the answer to a variable.
+---
+
 # ChatGPT
 
 Chat GPT is a built-in action that allows your script to communicate directly with OpenAI's large language models via the API protocol. This action makes Automation scripts exceptionally intelligent thanks to its ability to automatically process natural language, translate, summarize text, extract information, or automatically create content directly within the runtime.
@@ -37,8 +41,7 @@ Access the Models section on the OpenAI Platform page to see the list here: [htt
 | gpt-4o                       | The smartest model currently, excels at handling mathematical logic, programming, or in-depth content writing but at a higher cost. |
 | gpt-3.5-turbo                | Traditional model, basic intelligence level, handles translation tasks or simple text cleanup well.                         |
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * GPT API: Enter the secret key (Secret Key API) generated from your OpenAI account management page (the string usually starts with `sk-...`).
 * GPT Model: Enter the identifier name of the AI model you want to use, e.g., `gpt-3.5-turbo`, `gpt-3.5-turbo-0125`, `gpt-4o`...
 * Prompt: Enter the question, context, or detailed request that you want ChatGPT to process and respond to. You can fully embed data variables scraped from the browser into this field for AI analysis.

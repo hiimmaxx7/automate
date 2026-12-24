@@ -1,7 +1,5 @@
 ---
-description: >-
-  Add new data to the end of an existing Excel file without overwriting the current
-  content.
+description: Add a new row to the end of an Excel file without overwriting old data.
 ---
 
 # Append excel file
@@ -10,8 +8,7 @@ Append excel file is an intelligent action used to automatically find the first 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path to the Excel file where data needs to be appended (e.g., `D:\GPM\data.xlsx`).
 * Sheet index: The position of the sheet where data needs to be written, starting from 0 _(The first sheet is `0`)_.
 * Column Name or Index: The position of the column where data needs to be written. You can specify it in two ways:

@@ -1,3 +1,7 @@
+---
+description: Check whether an image is showing on the screen.
+---
+
 # Image exists
 
 This action helps the tool to quickly "glance" once to see if the target image is displayed on the screen. The result returned immediately is True (if found) or False (if not found).

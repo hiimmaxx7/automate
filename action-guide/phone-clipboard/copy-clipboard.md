@@ -8,8 +8,7 @@ Copy clipboard is the action of retrieving the content currently in the clipboar
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/7jdGyxH6V-Y).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Output Variable Name: The name of the variable that stores the clipboard content read from the device.
 
 <figure><img src="../../.gitbook/assets/pc-01.png" alt=""><figcaption></figcaption></figure>

@@ -1,3 +1,7 @@
+---
+description: Create a new folder on your computer.
+---
+
 # Create folder
 
 Create folder is an action used to initialize a completely new folder on the computer's hard drive at the specified path.
@@ -9,8 +13,7 @@ This action has an intelligent and safe operating mechanism:
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Folder Path: The absolute path to the folder you want to initialize (e.g., `D:\GPM_Softwares\Data_Crawler`).
 
 #### Practical example: Automatically create a folder to save screenshots by date

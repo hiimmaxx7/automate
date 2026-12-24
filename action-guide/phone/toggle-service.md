@@ -8,8 +8,7 @@ Toggle service is the action of turning on/off (changing the state of) a system 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/CY9salGJqBw).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Service type: Select the service to toggle:
   * `Airplane mode`: Airplane mode (disconnects all wireless connections).
   * `Wi-Fi`: Wi-Fi connection.

@@ -1,3 +1,7 @@
+---
+description: Press and hold the left mouse button, used for drag and drop.
+---
+
 # Mouse press and hold
 
 Mouse press and hold is an action that commands the mouse pointer to press down the left mouse button and maintain that pressed state (not released). This action typically does not stand alone but serves as a starting step for complex operations simulating real user behavior.

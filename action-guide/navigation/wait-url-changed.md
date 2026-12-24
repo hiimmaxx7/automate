@@ -1,11 +1,14 @@
+---
+description: Wait until the page moves to a different address.
+---
+
 # Wait URL Changed
 
 Wait URL Changed is an action that instructs the script to pause and continuously monitor the browser's address bar until the current URL changes to a new address, or the system will automatically skip if the specified timeout period is reached.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/a9qNt96X1SM).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Timeout (s): The maximum timeout period (in seconds) for the system to wait for the URL to change. If the URL remains the same after this period, the script will automatically proceed to the next action.
 
 #### Practical example: Waiting for payment gateway processing or successful redirect authentication

@@ -1,3 +1,7 @@
+---
+description: Exit the loop right away.
+---
+
 # Exit loop
 
 Exit loop is the action used to forcefully exit the current loop (For or While) immediately, regardless of whether the loop has completed its designated iterations. After exiting, the system will continue to execute the actions immediately following that loop block.

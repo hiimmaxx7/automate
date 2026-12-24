@@ -1,3 +1,7 @@
+---
+description: Switch to a newly opened window to work with it.
+---
+
 # Switch to popup
 
 Switch to popup is an action that instructs the script to transfer control from the current browser window to a newly opened child window (Popup Window).
@@ -9,8 +13,7 @@ Switch to popup is an action that instructs the script to transfer control from 
 * Iframe: Is a "frame" embedded within the same web page tab.
 * Popup: Is a completely new window detached from the old tab, operating independently (with its own title bar and maximize/minimize/close buttons).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Popup Title: The title of the popup window you want to switch to. The system applies a relative search mechanism (as long as the popup title contains the phrase you enter, the system will automatically recognize and jump in).
 
 #### Practical example: Handling the Google login window after clicking "Continue with Google"

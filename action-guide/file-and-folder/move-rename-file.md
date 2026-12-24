@@ -1,3 +1,7 @@
+---
+description: Move a file to another location or rename it.
+---
+
 # Move/rename file
 
 Move / rename file is a versatile action used to move a file from one location to another, or to rename that file right at its current location on the computer's hard drive.
@@ -6,8 +10,7 @@ Unlike copying (Copy file), this action will completely cut the data to the new 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Source File: The absolute path of the source file that needs to be moved or renamed (e.g., `D:\data\old_name.txt`).
 * Destination File: The absolute path of the destination file where it will be moved to, or the path containing the new file name after renaming (e.g., `E:\backup\old_name.txt` or `D:\data\new_name.txt`).
 

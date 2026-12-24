@@ -1,3 +1,7 @@
+---
+description: Close all tabs, keeping only one.
+---
+
 # Close all tab
 
 Close all tab is an action that instructs the browser to clean up and close multiple open tabs, keeping only the first tab (the tab with index = `0`) on the navigation bar. This action does not have any accompanying configuration parameters.

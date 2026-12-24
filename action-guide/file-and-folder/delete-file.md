@@ -1,5 +1,5 @@
 ---
-description: Delete file according to the File Path.
+description: Delete a file from your computer.
 ---
 
 # Delete file
@@ -10,8 +10,7 @@ Delete file is an action used to completely remove a file from the computer's ha
 
 > ⚠️ Important note: The file deleted by this action will disappear permanently and will not be in the Recycle Bin of Windows. Therefore, you need to be sure about the path before executing to avoid accidentally deleting important data.
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path to the file that needs to be deleted on the computer (For example: `D:\data\temp_cookie.txt`).
 
 #### Practical example: Automatically clean up temporary files after the script ends

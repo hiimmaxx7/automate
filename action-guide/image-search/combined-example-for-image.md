@@ -1,3 +1,7 @@
+---
+description: Examples of combining the image search actions.
+---
+
 # Example Combination for Image
 
 To create an intelligent automation script that smoothly handles real-world scenarios on the website or software interface, combining this trio of actions in a tight logical flow is the optimal solution.

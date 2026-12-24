@@ -1,11 +1,14 @@
+---
+description: Read data from a Google Sheet.
+---
+
 # Read google sheet
 
 Read google sheet is an action that instructs the automation script to connect to your Google Drive account to extract and read content from a cell or a range of data in an online Google Sheets file.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/kiBj-3YuRPI).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Credential file: Select the Google account authentication file (the file with the `.json` extension). This file acts as a security key, intended to establish a secure connection with the Google API system, authenticate, and grant permission for GPM Automate to read/write content on your Google Sheet.
   * _Detailed instructions_: You can watch the tutorial video on how to create this authentication file here:&#x20;
 * File ID: The unique identifier of the Google Sheets file to interact with, allowing the system to accurately identify the file to read data from.

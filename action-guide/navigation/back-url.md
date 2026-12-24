@@ -1,3 +1,7 @@
+---
+description: Go back to the previous page, like pressing Back.
+---
+
 # Back URL
 
 Back URL is the action that instructs the browser to return to the previously visited webpage in the browsing history, similar to clicking the back arrow button in the top left corner of the Chrome or Firefox browser. This action works automatically and does not have any accompanying configuration parameters.

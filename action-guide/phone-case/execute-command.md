@@ -8,8 +8,7 @@ Execute CMD is the action of running a shell command **inside** the device (thro
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/03NWE3RaSAc).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Script: The shell command to run on the device (without `adb shell`), for example `svc wifi enable` or `getprop ro.product.model`.
 * Output Variable Name: The name of the variable to store the returned result, for example `check`.
 

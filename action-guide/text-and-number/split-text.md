@@ -1,3 +1,7 @@
+---
+description: Split a string into parts by a separator.
+---
+
 # Split text
 
 Split text is used to break a large string of text into an array (list) of multiple sub-elements based on a specified delimiter (for example: the `|` character, comma `,`, colon `:`...).

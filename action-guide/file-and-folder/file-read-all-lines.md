@@ -1,3 +1,7 @@
+---
+description: Read a txt file, each line becomes one item.
+---
+
 # File read all lines
 
 File read all lines is an action used to read a `.txt` text file and automatically split each line in the file into a separate element, then store all of them in an output array.

@@ -1,3 +1,7 @@
+---
+description: Create a new empty Excel file.
+---
+
 # Create empty excel
 
 Create empty excel is an action used to initialize a completely new (`.xlsx` format) and empty Excel file at a specified path on your computer.
@@ -6,8 +10,7 @@ This action is often placed at the beginning of a script to prepare a clean stor
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path including the file name and `.xlsx` extension where you want to create the file (e.g., `D:\GPM\data_crawler.xlsx`).
 
 #### Practical example: Initialize the data export file before scraping articles

@@ -1,3 +1,7 @@
+---
+description: Add a line to the end of a txt file.
+---
+
 # File append line
 
 File append line is an action used to insert a new line of text at the end of a `.txt` file.
@@ -9,8 +13,7 @@ Unlike the overwrite action (File write all text), this action helps preserve al
 * If the file does not exist: The system will automatically create a new `.txt` file at the specified path and then proceed to insert the line of text.
 * If the file already exists: The system retains the old content, automatically moves to a new line at the end of the file, and appends the new line of data.
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * File Path: The absolute path to the `.txt` file you want to append data to (e.g., `D:\GPM\history_log.txt`).
 * Text: The text content (or variable containing text) that you want to append to the end of the file.
 

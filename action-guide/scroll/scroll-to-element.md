@@ -1,3 +1,7 @@
+---
+description: Scroll until the element you need is visible.
+---
+
 # Scroll to element
 
 This action instructs the browser to intelligently calculate and scroll the page until the selected element appears within the viewport.
@@ -6,8 +10,7 @@ This action instructs the browser to intelligently calculate and scroll the page
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/cCTEtuMtz-s).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * XPath: The XPath identifier path of the target element that you want to bring into view (e.g., `//button[@id="btn-load-more"]` or `//div[@class="footer-section"]`).
 
 #### Practical example: Bring a hidden button into view before clicking

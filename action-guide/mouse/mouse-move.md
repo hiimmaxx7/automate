@@ -1,3 +1,7 @@
+---
+description: Move the mouse to a position on the page.
+---
+
 # Mouse move
 
 ### Mouse move action

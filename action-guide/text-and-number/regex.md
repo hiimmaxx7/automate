@@ -1,11 +1,14 @@
+---
+description: Pick out exactly the text you need from a long text.
+---
+
 # Regex
 
 Regex (Regular Expression) is like a magnifying glass that helps you precisely find a piece of text hidden within a large document, or like a filter that allows you to keep the exact data format you need (such as phone numbers, emails, OTP codes) while discarding unnecessary surrounding text.
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/nlEQsaxawt4).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Text: The raw input text that needs data filtering (or a variable containing the text).
 * Regex: The filter code/syntax used to shape the structure of the string to be extracted.
 * Output variable: The name of the variable that stores the result after successful filtering.

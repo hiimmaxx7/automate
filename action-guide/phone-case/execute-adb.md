@@ -8,8 +8,7 @@ Execute ADB is an action that runs an ADB command targeting the controlled devic
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/03NWE3RaSAc).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Script: The ADB command to run (without `adb -s [serial]`), for example `get-serialno` or `shell pm list packages`.
 * Output Variable Name: The name of the variable to store the result returned from the command, for example `deviceNo`.
 

@@ -1,3 +1,7 @@
+---
+description: Wait until an image appears on the screen.
+---
+
 # Wait to image
 
 This action helps the tool pause and continuously "watch" the screen until the target image appears (or the timeout expires).

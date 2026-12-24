@@ -8,8 +8,7 @@ Start app is the action of opening and bringing an installed application to the 
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/Y3fCTzU9M4U).
 
-#### Explanation of configuration parameters:
-
+#### Configuration parameters
 * Package name: The package name of the application to open, for example `com.facebook.katana`.
 
 <figure><img src="../../.gitbook/assets/pa-04.png" alt=""><figcaption></figcaption></figure>

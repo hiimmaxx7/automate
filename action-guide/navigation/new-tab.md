@@ -1,3 +1,7 @@
+---
+description: Open a new tab.
+---
+
 # New tab
 
 New tab is an action that controls the browser to automatically open an additional empty tab in the running Profile, similar to clicking the `+` sign on the browser's tab bar.

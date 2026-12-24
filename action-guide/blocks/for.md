@@ -1,6 +1,5 @@
 ---
-description: >-
-  For is a command block used to repeat a group of actions a predetermined number of times. This loop uses a default counter variable called $loopIndex to track the progress of the iteration.
+description: Repeat a group of actions a set number of times.
 ---
 
 # For

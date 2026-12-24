@@ -1,3 +1,7 @@
+---
+description: Get a random number in the range you choose.
+---
+
 # Random number
 
 Random number is an action used to generate a random integer within the range from the minimum value to the maximum value set, and then store the result in an output variable.
@@ -6,8 +10,7 @@ This action is often used to create simulated data (age, number of friends to be
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/nlEQsaxawt4).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Min: The smallest number that can be obtained.
 * Max: The largest number that can be obtained.
 * Output variable: The name of the variable to store the generated random number.

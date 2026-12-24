@@ -1,3 +1,7 @@
+---
+description: Skip this round and go to the next loop round.
+---
+
 # Next loop
 
 Next loop is an action used to immediately stop the actions following it in the current loop iteration, skipping the remaining code of the loop block (For or While) to jump directly to the next iteration.

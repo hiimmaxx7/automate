@@ -1,3 +1,7 @@
+---
+description: Delete a whole folder from your computer.
+---
+
 # Delete folder
 
 Delete folder is an action used to completely remove a directory from the computer's hard drive at the specified path. When executed, this action will thoroughly scan and delete all files as well as subdirectories contained within it.
@@ -6,8 +10,7 @@ Delete folder is an action used to completely remove a directory from the comput
 
 🎥 Watch the tutorial video: [Here](https://youtu.be/EH7olDLAb9c).
 
-#### Configuration parameters:
-
+#### Configuration parameters
 * Folder Path: The absolute path to the folder that needs to be deleted on the computer (e.g., `D:\GPM_Data\temp_cache`).
 
 #### Practical example: Automatically clean up the cache folder after running the workflow
